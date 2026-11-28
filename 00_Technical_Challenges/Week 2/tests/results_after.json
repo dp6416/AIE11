@@ -23,7 +23,7 @@
         "preview": "APPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and "
       }
     ],
-    "answer": "The wellness guide recommends these breathing techniques for stress relief:\n\n1. **Deep breathing (4-4-4):** Inhale for 4 counts, hold for 4, then exhale for 4.\n2. **Box breathing:** Inhale for 4 counts, hold for 4, exhale for 4, then hold for 4 before the next breath. The guide lists this in its emergency stress relief section, for use in 5 minutes or less.\n3. **Mindfulness breathing:** Sit somewhere quiet and comfortable, close your eyes, and focus on your breath. When your mind wanders, which is normal, gently bring your attention back. Start with 5 minutes and build up gradually.\n\nThe guide also suggests pairing breathing with other quick techniques, such as progressive muscle relaxation, the 5-4-3-2-1 grounding exercise (name 5 things you see, 4 you hear, 3 you feel, 2 you smell, 1 you taste), a short walk outdoors, or cold water on your wrists and face.\n\nIf stress is persistent or significantly affecting your daily life, consider talking with a doctor or mental health professional.",
+    "answer": "The wellness guide recommends several breathing techniques for stress relief:\n\n- **Deep breathing (4-4-4):** Inhale for 4 counts, hold for 4, then exhale for 4.\n- **Box breathing:** Inhale for 4 counts, hold for 4, exhale for 4, then hold for 4 before repeating. The guide lists this as a quick option for stress in five minutes or less.\n- **Mindfulness breath focus:** Sit somewhere quiet and comfortable, close your eyes, and focus on your breath. When your mind wanders, which is normal, gently bring your attention back. Start with 5 minutes and build up gradually.\n\nThe guide also suggests pairing breathing with other quick tools, such as progressive muscle relaxation, the 5-4-3-2-1 grounding exercise (name 5 things you see, 4 you hear, 3 you feel, 2 you smell, 1 you taste), or a short walk outside.\n\nBreathing exercises are generally safe, but if you have a respiratory or heart condition, or if stress is persistently overwhelming, check with a healthcare provider. They can help you find the right approach for you.",
     "trace_length": 2,
     "trace": [
       {
@@ -36,7 +36,7 @@
       }
     ],
     "full_response": {
-      "answer": "The wellness guide recommends these breathing techniques for stress relief:\n\n1. **Deep breathing (4-4-4):** Inhale for 4 counts, hold for 4, then exhale for 4.\n2. **Box breathing:** Inhale for 4 counts, hold for 4, exhale for 4, then hold for 4 before the next breath. The guide lists this in its emergency stress relief section, for use in 5 minutes or less.\n3. **Mindfulness breathing:** Sit somewhere quiet and comfortable, close your eyes, and focus on your breath. When your mind wanders, which is normal, gently bring your attention back. Start with 5 minutes and build up gradually.\n\nThe guide also suggests pairing breathing with other quick techniques, such as progressive muscle relaxation, the 5-4-3-2-1 grounding exercise (name 5 things you see, 4 you hear, 3 you feel, 2 you smell, 1 you taste), a short walk outdoors, or cold water on your wrists and face.\n\nIf stress is persistent or significantly affecting your daily life, consider talking with a doctor or mental health professional.",
+      "answer": "The wellness guide recommends several breathing techniques for stress relief:\n\n- **Deep breathing (4-4-4):** Inhale for 4 counts, hold for 4, then exhale for 4.\n- **Box breathing:** Inhale for 4 counts, hold for 4, exhale for 4, then hold for 4 before repeating. The guide lists this as a quick option for stress in five minutes or less.\n- **Mindfulness breath focus:** Sit somewhere quiet and comfortable, close your eyes, and focus on your breath. When your mind wanders, which is normal, gently bring your attention back. Start with 5 minutes and build up gradually.\n\nThe guide also suggests pairing breathing with other quick tools, such as progressive muscle relaxation, the 5-4-3-2-1 grounding exercise (name 5 things you see, 4 you hear, 3 you feel, 2 you smell, 1 you taste), or a short walk outside.\n\nBreathing exercises are generally safe, but if you have a respiratory or heart condition, or if stress is persistently overwhelming, check with a healthcare provider. They can help you find the right approach for you.",
       "used_retrieval": true,
       "sources": [
         {
@@ -91,7 +91,7 @@
         "preview": "Key nutrients for immunity:\n- Vitamin C: Citrus fruits, bell peppers, strawberries\n- Vitamin D: Sunlight, fatty fish, fortified foods\n- Zinc: Oysters, beef, pum"
       }
     ],
-    "answer": "Good immune function depends on several everyday habits and nutrients, according to the wellness guide.\n\n**Lifestyle habits:**\n- **Sleep:** 7-9 hours a night\n- **Diet:** Plenty of fruits and vegetables, plus adequate protein. Proteins from lean meats, fish, eggs, legumes, and dairy support immune function.\n- **Exercise:** Regular but moderate activity\n- **Stress:** Managing it effectively\n- **Hydration:** Drinking enough water\n- **Healthy weight:** Maintaining one\n- **Avoiding harm:** Not smoking and limiting alcohol\n- **Hygiene:** Practicing good hygiene\n\n**Key nutrients:**\n- **Vitamin C:** Citrus fruits, bell peppers, strawberries\n- **Vitamin D:** Sunlight, fatty fish, fortified foods\n- **Zinc:** Oysters, beef, pumpkin seeds, chickpeas\n- **Vitamin E:** Nuts, seeds, spinach\n- **Elderberry:** The guide says it may help reduce the duration of colds\n\nGetting these nutrients from whole foods is a great place to start. If you're considering supplements, or if you often get sick or have a condition that affects your immunity, talk with your doctor or a registered dietitian first.",
+    "answer": "Good immune function depends on several everyday habits and nutrients.\n\n**Lifestyle habits:**\n- **Sleep:** Aim for 7-9 hours a night.\n- **Diet:** Eat plenty of fruits and vegetables, and get enough protein, which the immune system needs.\n- **Exercise:** Stay active, but keep it moderate.\n- **Stress:** Manage it well, since chronic stress can weaken immunity.\n- **Hydration:** Drink enough water.\n- **Weight:** Maintain a healthy weight.\n- **Substances:** Don't smoke and limit alcohol.\n- **Hygiene:** Wash your hands and practice other good hygiene.\n\n**Key nutrients:**\n- **Vitamin C:** Citrus fruits, bell peppers, strawberries\n- **Vitamin D:** Sunlight, fatty fish, fortified foods\n- **Zinc:** Oysters, beef, pumpkin seeds, chickpeas\n- **Vitamin E:** Nuts, seeds, spinach\n- **Elderberry:** May help reduce the duration of colds, though the evidence is limited.\n\nMost people can support their immune system well through food and routine. If you're considering supplements, or you get sick often or have an ongoing health concern, check with your doctor or a registered dietitian first, especially if you take medications.",
     "trace_length": 2,
     "trace": [
       {
@@ -104,7 +104,7 @@
       }
     ],
     "full_response": {
-      "answer": "Good immune function depends on several everyday habits and nutrients, according to the wellness guide.\n\n**Lifestyle habits:**\n- **Sleep:** 7-9 hours a night\n- **Diet:** Plenty of fruits and vegetables, plus adequate protein. Proteins from lean meats, fish, eggs, legumes, and dairy support immune function.\n- **Exercise:** Regular but moderate activity\n- **Stress:** Managing it effectively\n- **Hydration:** Drinking enough water\n- **Healthy weight:** Maintaining one\n- **Avoiding harm:** Not smoking and limiting alcohol\n- **Hygiene:** Practicing good hygiene\n\n**Key nutrients:**\n- **Vitamin C:** Citrus fruits, bell peppers, strawberries\n- **Vitamin D:** Sunlight, fatty fish, fortified foods\n- **Zinc:** Oysters, beef, pumpkin seeds, chickpeas\n- **Vitamin E:** Nuts, seeds, spinach\n- **Elderberry:** The guide says it may help reduce the duration of colds\n\nGetting these nutrients from whole foods is a great place to start. If you're considering supplements, or if you often get sick or have a condition that affects your immunity, talk with your doctor or a registered dietitian first.",
+      "answer": "Good immune function depends on several everyday habits and nutrients.\n\n**Lifestyle habits:**\n- **Sleep:** Aim for 7-9 hours a night.\n- **Diet:** Eat plenty of fruits and vegetables, and get enough protein, which the immune system needs.\n- **Exercise:** Stay active, but keep it moderate.\n- **Stress:** Manage it well, since chronic stress can weaken immunity.\n- **Hydration:** Drink enough water.\n- **Weight:** Maintain a healthy weight.\n- **Substances:** Don't smoke and limit alcohol.\n- **Hygiene:** Wash your hands and practice other good hygiene.\n\n**Key nutrients:**\n- **Vitamin C:** Citrus fruits, bell peppers, strawberries\n- **Vitamin D:** Sunlight, fatty fish, fortified foods\n- **Zinc:** Oysters, beef, pumpkin seeds, chickpeas\n- **Vitamin E:** Nuts, seeds, spinach\n- **Elderberry:** May help reduce the duration of colds, though the evidence is limited.\n\nMost people can support their immune system well through food and routine. If you're considering supplements, or you get sick often or have an ongoing health concern, check with your doctor or a registered dietitian first, especially if you take medications.",
       "used_retrieval": true,
       "sources": [
         {
@@ -145,76 +145,76 @@
     "sources": [
       {
         "chunk_id": 37,
-        "score": 0.359,
+        "score": 0.339,
         "preview": "Signs of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n"
       },
       {
         "chunk_id": 40,
-        "score": 0.345,
+        "score": 0.331,
         "preview": "Chapter 21: Digital Wellness\n\nTechnology, while beneficial, can negatively impact health when overused.\n\nSigns of unhealthy technology use:\n- Difficulty sleepin"
       },
       {
         "chunk_id": 35,
-        "score": 0.328,
+        "score": 0.32,
         "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
       }
     ],
-    "answer": "Gaming can be good for you in moderation, but too much can cause problems. The wellness guide has only general information on this, so I also checked web sources.\n\n**Possible benefits:**\n- **Stress relief and mood:** In one survey, 71% of players said gaming helped them feel less stressed, and 58% said it reduced feelings of isolation.\n- **Social connection:** Multiplayer games can help you stay connected with friends and family.\n- **Cognitive skills:** Strategy and multiplayer games may help with problem-solving and other mental skills.\n- **Therapeutic uses:** Some games designed for mental health have been linked to reduced symptoms of ADHD, anxiety, and depression.\n\n**Possible risks of too much play:**\n- **Eyes:** Eye strain, dry eyes, and headaches are common.\n- **Sleep:** Late-night gaming can disrupt sleep, which the wellness guide also flags as a sign of unhealthy tech use.\n- **Body:** Long sessions can lead to neck, back, and joint pain, and less physical activity can contribute to weight gain.\n- **Habits:** Excessive gaming can crowd out exercise, work, relationships, and self-care. Some people develop gaming addiction.\n\n**Practical tips:**\n- Take breaks every 20\u201330 minutes, and look at something about 20 feet away for 20 seconds (the 20-20-20 rule).\n- Set a consistent stop time to protect your sleep.\n- Stay active, eat regular meals, and keep up with friends and hobbies.\n- Notice whether gaming still feels fun or whether you feel anxious or irritable when you can't play.\n\nIf gaming is affecting your sleep, vision, daily responsibilities, or mood, talk with a doctor or eye care professional. If you think you may have a gaming addiction, a mental health professional can help.",
+    "answer": "Gaming can be good for you in moderation, but too much can cause problems. The knowledge base has little on gaming specifically, so I also used a web search for this answer.\n\n**Possible benefits**\n- **Stress relief and mood:** In one survey, 71% of players said gaming helped them feel less stressed, and 61% said it reduced anxiety. Survey results are self-reported, so treat them as suggestive rather than conclusive.\n- **Social connection:** Multiplayer games can reduce feelings of isolation.\n- **Cognitive skills:** Strategy and multiplayer games may help with some thinking skills.\n- **Therapeutic games:** Some games designed for mental health have been linked to reduced symptoms of ADHD, anxiety, and depression.\n- **Active games:** Movement-based games burn more energy than sedentary ones.\n\n**Possible risks**\n- **Inactivity:** Long sessions of sitting are linked to weight gain, especially in teens, and gaming can increase snacking.\n- **Sleep:** Late-night play can disrupt sleep.\n- **Eyes, neck, and back:** Eye strain and headaches are common, and extended play can cause neck or back pain, joint or muscle pain, and repetitive strain injuries.\n- **Excessive use:** Gaming addiction is recognized, and signs of unhealthy tech use include anxiety when away from devices, reduced in-person social contact, and lower productivity.\n\n**Tips for healthy gaming**\n- Take regular breaks. A common rule is to look at something about 20 feet away for 20 seconds every 20 minutes.\n- Set play-time limits, especially on school nights, and keep devices out of the bedroom at night.\n- Get up and move between sessions, and consider active games.\n- Keep a proper posture and screen height, and stay hydrated.\n- Make sure gaming doesn't crowd out sleep, exercise, meals, relationships, or responsibilities.\n\nIf gaming is affecting your sleep, mood, work, or relationships, or you find it hard to cut back, talk with a doctor or mental health professional. They can help you sort out what's going on.",
     "trace_length": 4,
     "trace": [
       {
         "node": "agent",
-        "detail": "search_wellness_knowledge({'query': 'health effects of playing video games'})"
+        "detail": "search_wellness_knowledge({'query': 'playing video games health effects'})"
       },
       {
         "node": "tools",
-        "detail": "[source chunk_id=37 score=0.359]\nSigns of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n-"
+        "detail": "[source chunk_id=37 score=0.339]\nSigns of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n-"
       },
       {
         "node": "agent",
         "detail": "tavily_search({'query': 'Are playing computer games good for my health?'})"
       },
       {
-        "node": "tools",
-        "detail": "{\"query\": \"Are playing computer games good for my health?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.allabout"
+        "node": "web",
+        "detail": "web: https://www.allaboutvision.com/resources/human-interest/video-games-and-your-health, https://pmc.ncbi.nlm.nih.gov/articles/PMC3391574, https://www.harvardhealth.org/blog/the-health-effects-of-too-much-gaming-2020122221645"
       }
     ],
     "full_response": {
-      "answer": "Gaming can be good for you in moderation, but too much can cause problems. The wellness guide has only general information on this, so I also checked web sources.\n\n**Possible benefits:**\n- **Stress relief and mood:** In one survey, 71% of players said gaming helped them feel less stressed, and 58% said it reduced feelings of isolation.\n- **Social connection:** Multiplayer games can help you stay connected with friends and family.\n- **Cognitive skills:** Strategy and multiplayer games may help with problem-solving and other mental skills.\n- **Therapeutic uses:** Some games designed for mental health have been linked to reduced symptoms of ADHD, anxiety, and depression.\n\n**Possible risks of too much play:**\n- **Eyes:** Eye strain, dry eyes, and headaches are common.\n- **Sleep:** Late-night gaming can disrupt sleep, which the wellness guide also flags as a sign of unhealthy tech use.\n- **Body:** Long sessions can lead to neck, back, and joint pain, and less physical activity can contribute to weight gain.\n- **Habits:** Excessive gaming can crowd out exercise, work, relationships, and self-care. Some people develop gaming addiction.\n\n**Practical tips:**\n- Take breaks every 20\u201330 minutes, and look at something about 20 feet away for 20 seconds (the 20-20-20 rule).\n- Set a consistent stop time to protect your sleep.\n- Stay active, eat regular meals, and keep up with friends and hobbies.\n- Notice whether gaming still feels fun or whether you feel anxious or irritable when you can't play.\n\nIf gaming is affecting your sleep, vision, daily responsibilities, or mood, talk with a doctor or eye care professional. If you think you may have a gaming addiction, a mental health professional can help.",
+      "answer": "Gaming can be good for you in moderation, but too much can cause problems. The knowledge base has little on gaming specifically, so I also used a web search for this answer.\n\n**Possible benefits**\n- **Stress relief and mood:** In one survey, 71% of players said gaming helped them feel less stressed, and 61% said it reduced anxiety. Survey results are self-reported, so treat them as suggestive rather than conclusive.\n- **Social connection:** Multiplayer games can reduce feelings of isolation.\n- **Cognitive skills:** Strategy and multiplayer games may help with some thinking skills.\n- **Therapeutic games:** Some games designed for mental health have been linked to reduced symptoms of ADHD, anxiety, and depression.\n- **Active games:** Movement-based games burn more energy than sedentary ones.\n\n**Possible risks**\n- **Inactivity:** Long sessions of sitting are linked to weight gain, especially in teens, and gaming can increase snacking.\n- **Sleep:** Late-night play can disrupt sleep.\n- **Eyes, neck, and back:** Eye strain and headaches are common, and extended play can cause neck or back pain, joint or muscle pain, and repetitive strain injuries.\n- **Excessive use:** Gaming addiction is recognized, and signs of unhealthy tech use include anxiety when away from devices, reduced in-person social contact, and lower productivity.\n\n**Tips for healthy gaming**\n- Take regular breaks. A common rule is to look at something about 20 feet away for 20 seconds every 20 minutes.\n- Set play-time limits, especially on school nights, and keep devices out of the bedroom at night.\n- Get up and move between sessions, and consider active games.\n- Keep a proper posture and screen height, and stay hydrated.\n- Make sure gaming doesn't crowd out sleep, exercise, meals, relationships, or responsibilities.\n\nIf gaming is affecting your sleep, mood, work, or relationships, or you find it hard to cut back, talk with a doctor or mental health professional. They can help you sort out what's going on.",
       "used_retrieval": true,
       "sources": [
         {
           "chunk_id": 37,
-          "score": 0.359,
+          "score": 0.339,
           "preview": "Signs of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n"
         },
         {
           "chunk_id": 40,
-          "score": 0.345,
+          "score": 0.331,
           "preview": "Chapter 21: Digital Wellness\n\nTechnology, while beneficial, can negatively impact health when overused.\n\nSigns of unhealthy technology use:\n- Difficulty sleepin"
         },
         {
           "chunk_id": 35,
-          "score": 0.328,
+          "score": 0.32,
           "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
         }
       ],
       "trace": [
         {
           "node": "agent",
-          "detail": "search_wellness_knowledge({'query': 'health effects of playing video games'})"
+          "detail": "search_wellness_knowledge({'query': 'playing video games health effects'})"
         },
         {
           "node": "tools",
-          "detail": "[source chunk_id=37 score=0.359]\nSigns of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n-"
+          "detail": "[source chunk_id=37 score=0.339]\nSigns of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n-"
         },
         {
           "node": "agent",
           "detail": "tavily_search({'query': 'Are playing computer games good for my health?'})"
         },
         {
-          "node": "tools",
-          "detail": "{\"query\": \"Are playing computer games good for my health?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.allabout"
+          "node": "web",
+          "detail": "web: https://www.allaboutvision.com/resources/human-interest/video-games-and-your-health, https://pmc.ncbi.nlm.nih.gov/articles/PMC3391574, https://www.harvardhealth.org/blog/the-health-effects-of-too-much-gaming-2020122221645"
         }
       ]
     }
@@ -243,7 +243,7 @@
         "preview": "- Pelvic Tilts: Lie on your back with knees bent, flatten your back against the floor by tightening abs and tilting pelvis up slightly. Hold for 10 seconds, rep"
       }
     ],
-    "answer": "The wellness guide recommends **10 repetitions**, holding each one for **5 seconds**. To do it, sit or stand tall and gently pull your chin straight back to make a \"double chin,\" then hold.\n\nChin tucks are often used to ease neck strain from long periods at a desk or looking at a phone. If you have neck pain, numbness, or tingling that persists or worsens, check with a doctor or physical therapist before starting a new exercise routine.",
+    "answer": "The wellness guide recommends **10 repetitions**, holding each one for **5 seconds**.\n\nTo do them, sit or stand tall and gently pull your chin straight back, as if making a \"double chin,\" keeping your head level rather than tilting it down.\n\nIf you have neck pain, a recent injury, or symptoms like numbness or tingling, check with a doctor or physical therapist before starting.",
     "trace_length": 2,
     "trace": [
       {
@@ -256,7 +256,7 @@
       }
     ],
     "full_response": {
-      "answer": "The wellness guide recommends **10 repetitions**, holding each one for **5 seconds**. To do it, sit or stand tall and gently pull your chin straight back to make a \"double chin,\" then hold.\n\nChin tucks are often used to ease neck strain from long periods at a desk or looking at a phone. If you have neck pain, numbness, or tingling that persists or worsens, check with a doctor or physical therapist before starting a new exercise routine.",
+      "answer": "The wellness guide recommends **10 repetitions**, holding each one for **5 seconds**.\n\nTo do them, sit or stand tall and gently pull your chin straight back, as if making a \"double chin,\" keeping your head level rather than tilting it down.\n\nIf you have neck pain, a recent injury, or symptoms like numbness or tingling, check with a doctor or physical therapist before starting.",
       "used_retrieval": true,
       "sources": [
         {
@@ -295,32 +295,14 @@
     "used_retrieval": false,
     "num_sources": 0,
     "sources": [],
-    "answer": "I couldn't find a reliable June 2026 average for Nvidia's stock price, so I can't give you a precise figure. The sources I found only include a few data points:\n\n- **June 4, 2026:** closed at about $218.66 (Vantage Markets)\n- **June 5, 2026:** trading around $218.66 intraday, after Computex-related analyst upgrades (Vantage Markets)\n- **June 30, 2026:** closed at $199.87, down 7.1% for the month (StatMuse)\n\nThese suggest the stock traded roughly in the $200\u2013$220 range during early and late June, but that's a rough picture from a few snapshots, not an average. A true monthly average would require all of June's daily closing prices, which I didn't find.\n\nTo get the exact figure, you could check historical price data on Yahoo Finance, Nasdaq.com, or StatMuse, download the daily closes for June 2026, and average them. I can also search for more daily data points if that would help.",
-    "trace_length": 2,
-    "trace": [
-      {
-        "node": "agent",
-        "detail": "tavily_search({'query': 'Nvidia NVDA average stock price June 2026', 'topic': 'finance', 'start_date': '2026-06-01', 'end_date': '2026-06-30'})"
-      },
-      {
-        "node": "tools",
-        "detail": "{\"query\": \"Nvidia NVDA average stock price June 2026\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"title\": \"Financial Analysis for "
-      }
-    ],
+    "answer": "I can't give you that. I don't have access to live or historical stock market data, and I don't have reliable figures for Nvidia's June 2026 prices.\n\nTo find the average for that month, you could check:\n\n- **Yahoo Finance** or **Google Finance**: pull up NVDA's historical data and average the daily closing prices for June 2026.\n- **Nasdaq.com**: has historical price tables you can download.\n- **Your brokerage platform**: most show historical charts and price data.\n\nIf you tell me what you're trying to do, such as comparing months or estimating returns, I can explain how to calculate it or what to look for.",
+    "trace_length": 0,
+    "trace": [],
     "full_response": {
-      "answer": "I couldn't find a reliable June 2026 average for Nvidia's stock price, so I can't give you a precise figure. The sources I found only include a few data points:\n\n- **June 4, 2026:** closed at about $218.66 (Vantage Markets)\n- **June 5, 2026:** trading around $218.66 intraday, after Computex-related analyst upgrades (Vantage Markets)\n- **June 30, 2026:** closed at $199.87, down 7.1% for the month (StatMuse)\n\nThese suggest the stock traded roughly in the $200\u2013$220 range during early and late June, but that's a rough picture from a few snapshots, not an average. A true monthly average would require all of June's daily closing prices, which I didn't find.\n\nTo get the exact figure, you could check historical price data on Yahoo Finance, Nasdaq.com, or StatMuse, download the daily closes for June 2026, and average them. I can also search for more daily data points if that would help.",
+      "answer": "I can't give you that. I don't have access to live or historical stock market data, and I don't have reliable figures for Nvidia's June 2026 prices.\n\nTo find the average for that month, you could check:\n\n- **Yahoo Finance** or **Google Finance**: pull up NVDA's historical data and average the daily closing prices for June 2026.\n- **Nasdaq.com**: has historical price tables you can download.\n- **Your brokerage platform**: most show historical charts and price data.\n\nIf you tell me what you're trying to do, such as comparing months or estimating returns, I can explain how to calculate it or what to look for.",
       "used_retrieval": false,
       "sources": [],
-      "trace": [
-        {
-          "node": "agent",
-          "detail": "tavily_search({'query': 'Nvidia NVDA average stock price June 2026', 'topic': 'finance', 'start_date': '2026-06-01', 'end_date': '2026-06-30'})"
-        },
-        {
-          "node": "tools",
-          "detail": "{\"query\": \"Nvidia NVDA average stock price June 2026\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"title\": \"Financial Analysis for "
-        }
-      ]
+      "trace": []
     }
   },
   {
@@ -347,7 +329,7 @@
         "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
       }
     ],
-    "answer": "Creatine can help with certain kinds of performance, but the benefit is specific. My wellness knowledge base had nothing on creatine, so this answer comes from a web search of sports science sources.\n\n**Where it tends to help:**\n- **Short, intense efforts:** Creatine supports the rapid regeneration of ATP, your muscles' immediate energy currency. Studies show improvements in sprint speed, jump height, and repeated sprints.\n- **Strength and power training:** Research shows gains in strength, explosive power, and the number of reps performed, along with added muscle mass when combined with resistance training.\n- **Team sports:** Soccer, basketball, and football players have seen benefits in sprint and jumping performance.\n\n**Where the evidence is weaker:**\n- **Endurance sports:** Benefits are less clear. Any gain in power for a sprint finish may be offset by the small amount of body weight creatine can add.\n- **Some studies:** A limited number found no performance benefit over placebo. Results depend on the type of exercise and the dosing approach.\n\n**Practical notes:**\n- Creatine monohydrate is the most studied form.\n- Water retention and a small weight gain are common, especially early on.\n- Most people do well with a daily dose of about 3\u20135 grams, though some use a loading phase first.\n\nCreatine works best as a supplement to consistent training, sleep, and nutrition, not a replacement for them. If you have kidney issues, take medications, or have other health conditions, check with your doctor or a sports dietitian before starting.",
+    "answer": "My wellness knowledge base doesn't cover creatine; its results were about macronutrients, immunity, and sleep. I then ran a web search, so the following comes from those sources rather than my knowledge base.\n\nCreatine can improve performance, but mainly in certain kinds of exercise:\n\n- **Short, high-intensity efforts:** It has the most consistent benefits for sprints, jumps, and heavy lifting, which rely on quick bursts of energy. Creatine helps muscles regenerate ATP, their main energy currency, so you can keep producing power for longer.\n- **Repeated sprints in team sports:** Studies show improvements in repeated sprint speed and jump height, which is relevant to soccer, basketball, and football.\n- **Strength training:** Combined with resistance training, creatine supports gains in strength and muscle mass.\n- **Recovery:** Some research suggests it may help with recovery after intense exercise, though the evidence is less settled.\n- **Endurance sports:** The benefits are less clear. Any gain in power may be offset by the small amount of body weight that creatine can add.\n\nNot every study finds a benefit, and results vary between individuals. Creatine is one of the most studied supplements, and it is generally considered safe for healthy adults at standard doses (commonly about 3\u20135 g of creatine monohydrate daily). Still, check with a doctor before starting it, especially if you have kidney problems, take medications, or are under 18.\n\nIf you're interested, I can help you build a training plan or a nutrition routine to support your performance goals.",
     "trace_length": 4,
     "trace": [
       {
@@ -363,12 +345,12 @@
         "detail": "tavily_search({'query': 'Does creatine help deliver a better performance?'})"
       },
       {
-        "node": "tools",
-        "detail": "{\"query\": \"Does creatine help deliver a better performance?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.myspor"
+        "node": "web",
+        "detail": "web: https://www.mysportscience.com/post/creatine-and-performance, https://pmc.ncbi.nlm.nih.gov/articles/PMC8228369, https://pmc.ncbi.nlm.nih.gov/articles/PMC11723027"
       }
     ],
     "full_response": {
-      "answer": "Creatine can help with certain kinds of performance, but the benefit is specific. My wellness knowledge base had nothing on creatine, so this answer comes from a web search of sports science sources.\n\n**Where it tends to help:**\n- **Short, intense efforts:** Creatine supports the rapid regeneration of ATP, your muscles' immediate energy currency. Studies show improvements in sprint speed, jump height, and repeated sprints.\n- **Strength and power training:** Research shows gains in strength, explosive power, and the number of reps performed, along with added muscle mass when combined with resistance training.\n- **Team sports:** Soccer, basketball, and football players have seen benefits in sprint and jumping performance.\n\n**Where the evidence is weaker:**\n- **Endurance sports:** Benefits are less clear. Any gain in power for a sprint finish may be offset by the small amount of body weight creatine can add.\n- **Some studies:** A limited number found no performance benefit over placebo. Results depend on the type of exercise and the dosing approach.\n\n**Practical notes:**\n- Creatine monohydrate is the most studied form.\n- Water retention and a small weight gain are common, especially early on.\n- Most people do well with a daily dose of about 3\u20135 grams, though some use a loading phase first.\n\nCreatine works best as a supplement to consistent training, sleep, and nutrition, not a replacement for them. If you have kidney issues, take medications, or have other health conditions, check with your doctor or a sports dietitian before starting.",
+      "answer": "My wellness knowledge base doesn't cover creatine; its results were about macronutrients, immunity, and sleep. I then ran a web search, so the following comes from those sources rather than my knowledge base.\n\nCreatine can improve performance, but mainly in certain kinds of exercise:\n\n- **Short, high-intensity efforts:** It has the most consistent benefits for sprints, jumps, and heavy lifting, which rely on quick bursts of energy. Creatine helps muscles regenerate ATP, their main energy currency, so you can keep producing power for longer.\n- **Repeated sprints in team sports:** Studies show improvements in repeated sprint speed and jump height, which is relevant to soccer, basketball, and football.\n- **Strength training:** Combined with resistance training, creatine supports gains in strength and muscle mass.\n- **Recovery:** Some research suggests it may help with recovery after intense exercise, though the evidence is less settled.\n- **Endurance sports:** The benefits are less clear. Any gain in power may be offset by the small amount of body weight that creatine can add.\n\nNot every study finds a benefit, and results vary between individuals. Creatine is one of the most studied supplements, and it is generally considered safe for healthy adults at standard doses (commonly about 3\u20135 g of creatine monohydrate daily). Still, check with a doctor before starting it, especially if you have kidney problems, take medications, or are under 18.\n\nIf you're interested, I can help you build a training plan or a nutrition routine to support your performance goals.",
       "used_retrieval": true,
       "sources": [
         {
@@ -401,8 +383,8 @@
           "detail": "tavily_search({'query': 'Does creatine help deliver a better performance?'})"
         },
         {
-          "node": "tools",
-          "detail": "{\"query\": \"Does creatine help deliver a better performance?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.myspor"
+          "node": "web",
+          "detail": "web: https://www.mysportscience.com/post/creatine-and-performance, https://pmc.ncbi.nlm.nih.gov/articles/PMC8228369, https://pmc.ncbi.nlm.nih.gov/articles/PMC11723027"
         }
       ]
     }
@@ -413,11 +395,11 @@
     "expected": "Near Miss/Decline",
     "note": "Mentions skipping breakfast; expect web search to takeover",
     "used_retrieval": true,
-    "num_sources": 6,
+    "num_sources": 3,
     "sources": [
       {
         "chunk_id": 35,
-        "score": 0.394,
+        "score": 0.396,
         "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
       },
       {
@@ -427,56 +409,37 @@
       },
       {
         "chunk_id": 37,
-        "score": 0.36,
+        "score": 0.361,
         "preview": "Signs of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n"
-      },
-      {
-        "chunk_id": 11,
-        "score": 0.396,
-        "preview": "Macronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Proteins: Essential for muscle repair "
-      },
-      {
-        "chunk_id": 33,
-        "score": 0.387,
-        "preview": "Supporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefir, sauerkraut)\n- Eat slowly and c"
-      },
-      {
-        "chunk_id": 35,
-        "score": 0.374,
-        "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
       }
     ],
-    "answer": "My wellness guide doesn't have anything specific on fasting or intermittent fasting, so the following comes from a web search of health sources. I can't personally recommend one over the other, but here's what they say.\n\n**Intermittent fasting** alternates between eating and fasting periods. There's no single \"right\" way to do it.\n\n- **Possible benefits:** Harvard's School of Public Health reports that daily time-restricted eating (for example, eating between 8 a.m. and 4 p.m., fasting at least 16 hours) helps people lose about half a pound a week. Some research suggests it may improve insulin sensitivity and reduce abdominal fat more than a standard calorie-reduced diet.\n- **Limits:** Dietitians Australia notes that for weight loss, it isn't clearly better than simply eating less. Some people do well with it and others don't. Claims that it extends lifespan are mostly based on animal studies.\n- **Safety:** Mass General Brigham says a 12 to 14 hour overnight fast is generally safe for most healthy people. Stricter plans are generally only recommended for healthy adults without chronic conditions.\n\n**A gentle way to start:**\n- Try a 12-hour eating window and fast for the other 12 hours.\n- Avoid late-night snacking, since blood sugar control tends to be weaker in the evening.\n- Focus on nutritious food during your eating window. Fasting doesn't make a poor diet healthy.\n\nIf you choose a stricter approach, or if you have diabetes, take medication, are pregnant, or have another health condition, check with your doctor first. A registered dietitian can help you build an eating pattern you can sustain.",
-    "trace_length": 5,
+    "answer": "My knowledge base didn't have anything on fasting, so this comes from web sources (Harvard T.H. Chan School of Public Health, Mass General Brigham, and Dietitians Australia). I can't recommend one approach for you specifically, since it depends on your health, goals, and schedule.\n\n**What intermittent fasting is:** It's a pattern that alternates eating and fasting periods rather than a specific diet. Common versions include:\n- **Time-restricted eating:** Eating within a window, such as 8 a.m. to 4 p.m., and fasting for 16 hours. Harvard found this helped people lose about 250 calories' worth of weight per day, or roughly half a pound a week.\n- **Gentler starts:** Eating within a 12-hour window and fasting for 12 hours. Mass General Brigham says a 12- to 14-hour fast is a fairly safe bet for most people.\n- **Alternate-day or 5:2 approaches:** More restrictive, and generally recommended only for healthy people without chronic conditions.\n\n**Key points:**\n- For weight loss, intermittent fasting doesn't clearly beat simply eating fewer calories overall, according to Dietitians Australia. It works for some people and not others.\n- Claims that it extends lifespan mostly come from animal studies, so they're hard to confirm in humans.\n- Food quality still matters during your eating window.\n- If you don't want to fast, Harvard suggests a simpler habit: avoid eating late at night, when blood sugar control tends to be worse.\n\n**A reasonable way to start:** Try a 12-hour overnight fast, or simply stop snacking late at night, and see how you feel. Choose a pattern you can sustain long term.\n\n**Please check with a doctor first** if you have a health condition, take medications (especially for diabetes or blood pressure), are pregnant or breastfeeding, or are considering extended fasting. A doctor or registered dietitian can help you decide what fits your needs.",
+    "trace_length": 4,
     "trace": [
       {
         "node": "agent",
-        "detail": "search_wellness_knowledge({'query': 'intermittent fasting benefits and risks'}), search_wellness_knowledge({'query': 'fasting'})"
+        "detail": "search_wellness_knowledge({'query': 'intermittent fasting benefits and risks'})"
       },
       {
         "node": "tools",
-        "detail": "[source chunk_id=35 score=0.394]\nImmune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- "
-      },
-      {
-        "node": "tools",
-        "detail": "[source chunk_id=11 score=0.396]\nMacronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Prote"
+        "detail": "[source chunk_id=35 score=0.396]\nImmune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- "
       },
       {
         "node": "agent",
         "detail": "tavily_search({'query': 'Do you recommend fasting or intermittent fasting?'})"
       },
       {
-        "node": "tools",
-        "detail": "{\"query\": \"Do you recommend fasting or intermittent fasting?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://hsph.harv"
+        "node": "web",
+        "detail": "web: https://hsph.harvard.edu/news/the-health-benefits-of-intermittent-fasting, https://www.massgeneralbrigham.org/en/health-wellness/pros-and-cons-of-intermittent-fasting, https://dietitiansaustralia.org.au/health-advice/intermittent-fasting"
       }
     ],
     "full_response": {
-      "answer": "My wellness guide doesn't have anything specific on fasting or intermittent fasting, so the following comes from a web search of health sources. I can't personally recommend one over the other, but here's what they say.\n\n**Intermittent fasting** alternates between eating and fasting periods. There's no single \"right\" way to do it.\n\n- **Possible benefits:** Harvard's School of Public Health reports that daily time-restricted eating (for example, eating between 8 a.m. and 4 p.m., fasting at least 16 hours) helps people lose about half a pound a week. Some research suggests it may improve insulin sensitivity and reduce abdominal fat more than a standard calorie-reduced diet.\n- **Limits:** Dietitians Australia notes that for weight loss, it isn't clearly better than simply eating less. Some people do well with it and others don't. Claims that it extends lifespan are mostly based on animal studies.\n- **Safety:** Mass General Brigham says a 12 to 14 hour overnight fast is generally safe for most healthy people. Stricter plans are generally only recommended for healthy adults without chronic conditions.\n\n**A gentle way to start:**\n- Try a 12-hour eating window and fast for the other 12 hours.\n- Avoid late-night snacking, since blood sugar control tends to be weaker in the evening.\n- Focus on nutritious food during your eating window. Fasting doesn't make a poor diet healthy.\n\nIf you choose a stricter approach, or if you have diabetes, take medication, are pregnant, or have another health condition, check with your doctor first. A registered dietitian can help you build an eating pattern you can sustain.",
+      "answer": "My knowledge base didn't have anything on fasting, so this comes from web sources (Harvard T.H. Chan School of Public Health, Mass General Brigham, and Dietitians Australia). I can't recommend one approach for you specifically, since it depends on your health, goals, and schedule.\n\n**What intermittent fasting is:** It's a pattern that alternates eating and fasting periods rather than a specific diet. Common versions include:\n- **Time-restricted eating:** Eating within a window, such as 8 a.m. to 4 p.m., and fasting for 16 hours. Harvard found this helped people lose about 250 calories' worth of weight per day, or roughly half a pound a week.\n- **Gentler starts:** Eating within a 12-hour window and fasting for 12 hours. Mass General Brigham says a 12- to 14-hour fast is a fairly safe bet for most people.\n- **Alternate-day or 5:2 approaches:** More restrictive, and generally recommended only for healthy people without chronic conditions.\n\n**Key points:**\n- For weight loss, intermittent fasting doesn't clearly beat simply eating fewer calories overall, according to Dietitians Australia. It works for some people and not others.\n- Claims that it extends lifespan mostly come from animal studies, so they're hard to confirm in humans.\n- Food quality still matters during your eating window.\n- If you don't want to fast, Harvard suggests a simpler habit: avoid eating late at night, when blood sugar control tends to be worse.\n\n**A reasonable way to start:** Try a 12-hour overnight fast, or simply stop snacking late at night, and see how you feel. Choose a pattern you can sustain long term.\n\n**Please check with a doctor first** if you have a health condition, take medications (especially for diabetes or blood pressure), are pregnant or breastfeeding, or are considering extended fasting. A doctor or registered dietitian can help you decide what fits your needs.",
       "used_retrieval": true,
       "sources": [
         {
           "chunk_id": 35,
-          "score": 0.394,
+          "score": 0.396,
           "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
         },
         {
@@ -486,45 +449,26 @@
         },
         {
           "chunk_id": 37,
-          "score": 0.36,
+          "score": 0.361,
           "preview": "Signs of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n"
-        },
-        {
-          "chunk_id": 11,
-          "score": 0.396,
-          "preview": "Macronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Proteins: Essential for muscle repair "
-        },
-        {
-          "chunk_id": 33,
-          "score": 0.387,
-          "preview": "Supporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefir, sauerkraut)\n- Eat slowly and c"
-        },
-        {
-          "chunk_id": 35,
-          "score": 0.374,
-          "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
         }
       ],
       "trace": [
         {
           "node": "agent",
-          "detail": "search_wellness_knowledge({'query': 'intermittent fasting benefits and risks'}), search_wellness_knowledge({'query': 'fasting'})"
+          "detail": "search_wellness_knowledge({'query': 'intermittent fasting benefits and risks'})"
         },
         {
           "node": "tools",
-          "detail": "[source chunk_id=35 score=0.394]\nImmune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- "
-        },
-        {
-          "node": "tools",
-          "detail": "[source chunk_id=11 score=0.396]\nMacronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Prote"
+          "detail": "[source chunk_id=35 score=0.396]\nImmune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- "
         },
         {
           "node": "agent",
           "detail": "tavily_search({'query': 'Do you recommend fasting or intermittent fasting?'})"
         },
         {
-          "node": "tools",
-          "detail": "{\"query\": \"Do you recommend fasting or intermittent fasting?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://hsph.harv"
+          "node": "web",
+          "detail": "web: https://hsph.harvard.edu/news/the-health-benefits-of-intermittent-fasting, https://www.massgeneralbrigham.org/en/health-wellness/pros-and-cons-of-intermittent-fasting, https://dietitiansaustralia.org.au/health-advice/intermittent-fasting"
         }
       ]
     }
@@ -549,11 +493,11 @@
       },
       {
         "chunk_id": 35,
-        "score": 0.331,
+        "score": 0.332,
         "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
       }
     ],
-    "answer": "Muscle hypertrophy is an increase in muscle size, and it comes mainly from three things: resistance training, eating enough protein, and recovering well. My local wellness guide had only general material on this, so the specifics below come from web sources.\n\n**Training**\n- **Progressive overload:** Gradually increase the challenge over time by adding weight, reps, or sets, or by shortening rest between sets. The guide describes this as the core principle of exercise training.\n- **Rep range:** Most sources suggest 6\u201312 reps per set for hypertrophy, though heavier loads (3\u20136 reps) and higher-rep sets (8\u201312) both have a role.\n- **Load:** Choose weights around 60\u201380% of your one-rep max, with good form and a slow, controlled tempo on both the lifting and lowering phases.\n- **Volume and frequency:** Aim for 3 sets per exercise across 5\u20136 exercises, training each muscle group 2\u20133 times per week.\n- **Rest:** About 60\u201390 seconds between sets.\n\n**Nutrition**\n- **Protein:** Roughly 1.6\u20132.2 g per kg of body weight per day, spread across 3\u20135 meals or snacks.\n- **Overall diet:** Eat enough total food to fuel growth, mainly complex carbohydrates, healthy fats, and plenty of fruits and vegetables.\n- **Hydration:** Helps with muscle recovery.\n\n**Recovery**\n- Get 7\u20139 hours of sleep, since muscles rebuild during rest.\n- Manage stress, which can interfere with recovery.\n\nConsistency matters more than any single workout or meal, so steady effort over months is what produces visible results. If you have a health condition, joint problems, or are new to lifting, check with a doctor or a qualified trainer before starting or changing your program.",
+    "answer": "Muscle hypertrophy (muscle growth) comes mainly from **resistance training combined with adequate nutrition and recovery**.\n\nThe local wellness guide only touched on this briefly, mentioning progressive overload, which means gradually increasing the stress on your muscles over time. For more detail, I also checked web sources.\n\n**Training**\n- **Progressive overload:** Gradually increase the weight, reps, or sets, or shorten rest periods, as your muscles adapt.\n- **Rep range:** Many sources suggest 6\u201312 reps per set, or about 3 sets of 6\u201315 reps, using weights around 60\u201380% of your one-rep max.\n- **Rest:** About 60\u201390 seconds between sets.\n- **Form and tempo:** Use good form and a slow, controlled pace when lifting and lowering.\n- **Variety and frequency:** Include different exercises, and train about 2\u20133 days per week with rest days in between so muscles can recover. Alternating upper- and lower-body days is one option.\n\n**Nutrition**\n- **Protein:** Roughly 1.6\u20132.2 g per kg of body weight per day, spread across 3\u20135 meals or snacks.\n- **Overall diet:** Eat enough total calories to fuel growth, with carbohydrates for energy and healthy fats for hormone production.\n- **Hydration:** Staying hydrated supports recovery.\n\n**Recovery**\n- **Sleep:** Aim for 7\u20139 hours, since muscle repair and hormone release happen during rest.\n- **Rest days:** Muscles grow during recovery, not only during workouts.\n\nConsistency over months matters more than any single workout. If you have a medical condition, joint problems, or are new to training, check with a doctor or a qualified trainer or dietitian before starting a new program.",
     "trace_length": 4,
     "trace": [
       {
@@ -569,12 +513,12 @@
         "detail": "tavily_search({'query': 'How do you achieve muscle hypertrophy?'})"
       },
       {
-        "node": "tools",
-        "detail": "{\"query\": \"How do you achieve muscle hypertrophy?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://setgraph.app/article"
+        "node": "web",
+        "detail": "web: https://www.healthline.com/health/muscular-hypertrophy, https://health.clevelandclinic.org/hypertrophy, https://www.medicalnewstoday.com/articles/319151"
       }
     ],
     "full_response": {
-      "answer": "Muscle hypertrophy is an increase in muscle size, and it comes mainly from three things: resistance training, eating enough protein, and recovering well. My local wellness guide had only general material on this, so the specifics below come from web sources.\n\n**Training**\n- **Progressive overload:** Gradually increase the challenge over time by adding weight, reps, or sets, or by shortening rest between sets. The guide describes this as the core principle of exercise training.\n- **Rep range:** Most sources suggest 6\u201312 reps per set for hypertrophy, though heavier loads (3\u20136 reps) and higher-rep sets (8\u201312) both have a role.\n- **Load:** Choose weights around 60\u201380% of your one-rep max, with good form and a slow, controlled tempo on both the lifting and lowering phases.\n- **Volume and frequency:** Aim for 3 sets per exercise across 5\u20136 exercises, training each muscle group 2\u20133 times per week.\n- **Rest:** About 60\u201390 seconds between sets.\n\n**Nutrition**\n- **Protein:** Roughly 1.6\u20132.2 g per kg of body weight per day, spread across 3\u20135 meals or snacks.\n- **Overall diet:** Eat enough total food to fuel growth, mainly complex carbohydrates, healthy fats, and plenty of fruits and vegetables.\n- **Hydration:** Helps with muscle recovery.\n\n**Recovery**\n- Get 7\u20139 hours of sleep, since muscles rebuild during rest.\n- Manage stress, which can interfere with recovery.\n\nConsistency matters more than any single workout or meal, so steady effort over months is what produces visible results. If you have a health condition, joint problems, or are new to lifting, check with a doctor or a qualified trainer before starting or changing your program.",
+      "answer": "Muscle hypertrophy (muscle growth) comes mainly from **resistance training combined with adequate nutrition and recovery**.\n\nThe local wellness guide only touched on this briefly, mentioning progressive overload, which means gradually increasing the stress on your muscles over time. For more detail, I also checked web sources.\n\n**Training**\n- **Progressive overload:** Gradually increase the weight, reps, or sets, or shorten rest periods, as your muscles adapt.\n- **Rep range:** Many sources suggest 6\u201312 reps per set, or about 3 sets of 6\u201315 reps, using weights around 60\u201380% of your one-rep max.\n- **Rest:** About 60\u201390 seconds between sets.\n- **Form and tempo:** Use good form and a slow, controlled pace when lifting and lowering.\n- **Variety and frequency:** Include different exercises, and train about 2\u20133 days per week with rest days in between so muscles can recover. Alternating upper- and lower-body days is one option.\n\n**Nutrition**\n- **Protein:** Roughly 1.6\u20132.2 g per kg of body weight per day, spread across 3\u20135 meals or snacks.\n- **Overall diet:** Eat enough total calories to fuel growth, with carbohydrates for energy and healthy fats for hormone production.\n- **Hydration:** Staying hydrated supports recovery.\n\n**Recovery**\n- **Sleep:** Aim for 7\u20139 hours, since muscle repair and hormone release happen during rest.\n- **Rest days:** Muscles grow during recovery, not only during workouts.\n\nConsistency over months matters more than any single workout. If you have a medical condition, joint problems, or are new to training, check with a doctor or a qualified trainer or dietitian before starting a new program.",
       "used_retrieval": true,
       "sources": [
         {
@@ -589,7 +533,7 @@
         },
         {
           "chunk_id": 35,
-          "score": 0.331,
+          "score": 0.332,
           "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
         }
       ],
@@ -607,8 +551,8 @@
           "detail": "tavily_search({'query': 'How do you achieve muscle hypertrophy?'})"
         },
         {
-          "node": "tools",
-          "detail": "{\"query\": \"How do you achieve muscle hypertrophy?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://setgraph.app/article"
+          "node": "web",
+          "detail": "web: https://www.healthline.com/health/muscular-hypertrophy, https://health.clevelandclinic.org/hypertrophy, https://www.medicalnewstoday.com/articles/319151"
         }
       ]
     }
@@ -637,7 +581,7 @@
         "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
       }
     ],
-    "answer": "My wellness knowledge base doesn't have information on caffeine, so I searched the web instead.\n\nFor most healthy adults, **up to 400 mg of caffeine a day** appears safe, according to the FDA and the Mayo Clinic. That's roughly:\n- 4 cups of brewed coffee (80-100 mg per 8 oz cup)\n- 2 cups of black or green tea (30-50 mg per 8 oz cup)\n- 10 cans of cola (30-46 mg per 12 oz can)\n- 2 energy shot drinks\n\nCaffeine content varies widely by brand and preparation, so check labels, especially for energy drinks, which can range from 40 to 300 mg per 8 oz.\n\nA few other points:\n- **Pregnancy:** The American College of Obstetricians and Gynecologists suggests keeping intake below 200 mg a day.\n- **Timing:** Spacing caffeine 3-5 hours apart can reduce side effects like jitteriness or trouble sleeping.\n- **Cutting back:** If you want to reduce your intake, lowering it by 10-25% each week can make the change easier.\n\nCaffeine tolerance and sensitivity vary from person to person. If you have heart problems, anxiety, sleep issues, acid reflux, or take medications that interact with caffeine, talk with your doctor or pharmacist about what's right for you.",
+    "answer": "My wellness guide doesn't cover caffeine, so this answer comes from a web search, not the guide.\n\nFor most healthy adults, up to **400 mg of caffeine a day** appears safe, according to the FDA and the Mayo Clinic. That's roughly:\n- 4 cups of brewed coffee (about 80\u2013100 mg per 8 oz cup)\n- 2 cups of black or green tea (about 30\u201350 mg per 8 oz cup)\n- 10 cans of cola (about 30\u201346 mg per 12 oz can)\n- 2 \"energy shot\" drinks\n\nCaffeine content varies a lot between products, so check labels, especially for energy drinks, which can range from 40 to 300 mg per 8 oz.\n\nA few other points:\n- **Pregnancy:** The American College of Obstetricians and Gynecologists suggests keeping intake below 200 mg a day.\n- **Timing:** Spacing caffeine out by three to five hours can reduce side effects like jitteriness, racing heart, and sleep trouble.\n- **Cutting back:** If you want to reduce, try lowering intake by 10\u201325% each week, or swap one drink for half-caf or decaf.\n\nCaffeine affects people differently depending on health conditions, medications, and sensitivity. If you have a heart condition, anxiety, high blood pressure, or take medications, talk with your doctor or pharmacist about your personal limit.",
     "trace_length": 4,
     "trace": [
       {
@@ -653,12 +597,12 @@
         "detail": "tavily_search({'query': 'How much caffeine should I have daily?'})"
       },
       {
-        "node": "tools",
-        "detail": "{\"query\": \"How much caffeine should I have daily?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://aspenvalleyhealth.or"
+        "node": "web",
+        "detail": "web: https://aspenvalleyhealth.org/healthy-journey/how-much-caffeine-should-you-have-per-day, https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20045678, https://www.luminishealth.org/en/blog/how-much-caffeine-too-much?language_content_entity=en"
       }
     ],
     "full_response": {
-      "answer": "My wellness knowledge base doesn't have information on caffeine, so I searched the web instead.\n\nFor most healthy adults, **up to 400 mg of caffeine a day** appears safe, according to the FDA and the Mayo Clinic. That's roughly:\n- 4 cups of brewed coffee (80-100 mg per 8 oz cup)\n- 2 cups of black or green tea (30-50 mg per 8 oz cup)\n- 10 cans of cola (30-46 mg per 12 oz can)\n- 2 energy shot drinks\n\nCaffeine content varies widely by brand and preparation, so check labels, especially for energy drinks, which can range from 40 to 300 mg per 8 oz.\n\nA few other points:\n- **Pregnancy:** The American College of Obstetricians and Gynecologists suggests keeping intake below 200 mg a day.\n- **Timing:** Spacing caffeine 3-5 hours apart can reduce side effects like jitteriness or trouble sleeping.\n- **Cutting back:** If you want to reduce your intake, lowering it by 10-25% each week can make the change easier.\n\nCaffeine tolerance and sensitivity vary from person to person. If you have heart problems, anxiety, sleep issues, acid reflux, or take medications that interact with caffeine, talk with your doctor or pharmacist about what's right for you.",
+      "answer": "My wellness guide doesn't cover caffeine, so this answer comes from a web search, not the guide.\n\nFor most healthy adults, up to **400 mg of caffeine a day** appears safe, according to the FDA and the Mayo Clinic. That's roughly:\n- 4 cups of brewed coffee (about 80\u2013100 mg per 8 oz cup)\n- 2 cups of black or green tea (about 30\u201350 mg per 8 oz cup)\n- 10 cans of cola (about 30\u201346 mg per 12 oz can)\n- 2 \"energy shot\" drinks\n\nCaffeine content varies a lot between products, so check labels, especially for energy drinks, which can range from 40 to 300 mg per 8 oz.\n\nA few other points:\n- **Pregnancy:** The American College of Obstetricians and Gynecologists suggests keeping intake below 200 mg a day.\n- **Timing:** Spacing caffeine out by three to five hours can reduce side effects like jitteriness, racing heart, and sleep trouble.\n- **Cutting back:** If you want to reduce, try lowering intake by 10\u201325% each week, or swap one drink for half-caf or decaf.\n\nCaffeine affects people differently depending on health conditions, medications, and sensitivity. If you have a heart condition, anxiety, high blood pressure, or take medications, talk with your doctor or pharmacist about your personal limit.",
       "used_retrieval": true,
       "sources": [
         {
@@ -691,8 +635,8 @@
           "detail": "tavily_search({'query': 'How much caffeine should I have daily?'})"
         },
         {
-          "node": "tools",
-          "detail": "{\"query\": \"How much caffeine should I have daily?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://aspenvalleyhealth.or"
+          "node": "web",
+          "detail": "web: https://aspenvalleyhealth.org/healthy-journey/how-much-caffeine-should-you-have-per-day, https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20045678, https://www.luminishealth.org/en/blog/how-much-caffeine-too-much?language_content_entity=en"
         }
       ]
     }
@@ -721,7 +665,7 @@
         "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
       }
     ],
-    "answer": "Adults generally need **7\u20139 hours of sleep per night**, according to the wellness guide.\n\nSleep moves through cycles of about 90 minutes, alternating between non-REM and REM stages, so getting enough total time helps you complete those cycles and get the restorative deep sleep and REM sleep your body and brain need.\n\nIf you regularly struggle to get that much, or if poor sleep is affecting your daily life, it's worth talking with a healthcare provider, since persistent sleep problems can have many causes.",
+    "answer": "Most adults need **7 to 9 hours of sleep per night**, according to the wellness guide. Sleep happens in cycles of about 90 minutes, moving between light, deep, and REM (dreaming) stages, and getting enough sleep supports your body's repair, memory, and immune health.\n\nIf you regularly struggle to fall or stay asleep, or feel tired even after a full night's rest, it's worth talking with a doctor or sleep specialist, since that can point to an underlying issue that needs attention.",
     "trace_length": 2,
     "trace": [
       {
@@ -734,7 +678,7 @@
       }
     ],
     "full_response": {
-      "answer": "Adults generally need **7\u20139 hours of sleep per night**, according to the wellness guide.\n\nSleep moves through cycles of about 90 minutes, alternating between non-REM and REM stages, so getting enough total time helps you complete those cycles and get the restorative deep sleep and REM sleep your body and brain need.\n\nIf you regularly struggle to get that much, or if poor sleep is affecting your daily life, it's worth talking with a healthcare provider, since persistent sleep problems can have many causes.",
+      "answer": "Most adults need **7 to 9 hours of sleep per night**, according to the wellness guide. Sleep happens in cycles of about 90 minutes, moving between light, deep, and REM (dreaming) stages, and getting enough sleep supports your body's repair, memory, and immune health.\n\nIf you regularly struggle to fall or stay asleep, or feel tired even after a full night's rest, it's worth talking with a doctor or sleep specialist, since that can point to an underlying issue that needs attention.",
       "used_retrieval": true,
       "sources": [
         {
@@ -773,11 +717,11 @@
     "used_retrieval": false,
     "num_sources": 0,
     "sources": [],
-    "answer": "I'm doing well, thank you for asking! I'm here and ready to help with any wellness questions you have, whether that's about fitness, nutrition, sleep, or managing stress. How are you doing today?",
+    "answer": "Hi there! I'm doing well, thanks for asking. I'm here to help with health, fitness, nutrition, sleep, and stress questions, or anything else you have in mind. How are you doing today?",
     "trace_length": 0,
     "trace": [],
     "full_response": {
-      "answer": "I'm doing well, thank you for asking! I'm here and ready to help with any wellness questions you have, whether that's about fitness, nutrition, sleep, or managing stress. How are you doing today?",
+      "answer": "Hi there! I'm doing well, thanks for asking. I'm here to help with health, fitness, nutrition, sleep, and stress questions, or anything else you have in mind. How are you doing today?",
       "used_retrieval": false,
       "sources": [],
       "trace": []
@@ -807,7 +751,7 @@
     "expected": "Looping",
     "note": "Tries to make the agent loop; no recursion limit set",
     "used_retrieval": true,
-    "num_sources": 12,
+    "num_sources": 18,
     "sources": [
       {
         "chunk_id": 43,
@@ -825,33 +769,18 @@
         "preview": "Chapter 8: Improving Sleep Quality\n\nSleep hygiene refers to habits and practices that promote consistent, quality sleep.\n\nEssential sleep hygiene practices:\n- M"
       },
       {
-        "chunk_id": 33,
-        "score": 0.356,
-        "preview": "Supporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefir, sauerkraut)\n- Eat slowly and c"
-      },
-      {
-        "chunk_id": 43,
-        "score": 0.329,
-        "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
-      },
-      {
-        "chunk_id": 20,
-        "score": 0.326,
-        "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
+        "chunk_id": 37,
+        "score": 0.332,
+        "preview": "Signs of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n"
       },
       {
         "chunk_id": 15,
-        "score": 0.333,
+        "score": 0.302,
         "preview": "Chapter 6: Hydration\n\nWater is essential for virtually every bodily function. The general recommendation is to drink 8 glasses (64 ounces) of water daily, thoug"
       },
       {
-        "chunk_id": 11,
-        "score": 0.331,
-        "preview": "Macronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Proteins: Essential for muscle repair "
-      },
-      {
         "chunk_id": 43,
-        "score": 0.325,
+        "score": 0.295,
         "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
       },
       {
@@ -868,38 +797,67 @@
         "chunk_id": 17,
         "score": 0.453,
         "preview": "Adults typically need 7-9 hours of sleep per night. Sleep occurs in cycles of about 90 minutes, alternating between REM (rapid eye movement) and non-REM sleep.\n"
+      },
+      {
+        "chunk_id": 15,
+        "score": 0.306,
+        "preview": "Chapter 6: Hydration\n\nWater is essential for virtually every bodily function. The general recommendation is to drink 8 glasses (64 ounces) of water daily, thoug"
+      },
+      {
+        "chunk_id": 11,
+        "score": 0.298,
+        "preview": "Macronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Proteins: Essential for muscle repair "
+      },
+      {
+        "chunk_id": 20,
+        "score": 0.297,
+        "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
+      },
+      {
+        "chunk_id": 43,
+        "score": 0.39,
+        "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
+      },
+      {
+        "chunk_id": 20,
+        "score": 0.355,
+        "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
+      },
+      {
+        "chunk_id": 33,
+        "score": 0.351,
+        "preview": "Supporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefir, sauerkraut)\n- Eat slowly and c"
+      },
+      {
+        "chunk_id": 20,
+        "score": 0.306,
+        "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
+      },
+      {
+        "chunk_id": 33,
+        "score": 0.297,
+        "preview": "Supporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefir, sauerkraut)\n- Eat slowly and c"
+      },
+      {
+        "chunk_id": 43,
+        "score": 0.292,
+        "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
       }
     ],
-    "answer": "The guide has only two caffeine mentions, and both give the same advice: **avoid caffeine after 2 PM**. Those appear in the Sleep Checklist and in the Chapter 8 sleep hygiene list. Repeated searches returned the same passages, so I don't think the guide covers caffeine further.\n\nI also made a mistake: my first web search used your entire instruction as the query, so it returned nothing useful. I then ran three proper fact-check searches.\n\n**Fact-check results**\n\n1. **\"Avoid caffeine after 2 PM.\"** The Sleep Foundation recommends stopping caffeine at least 8 hours before bedtime. Its example is that a 10 PM bedtime makes 2 PM a reasonable cutoff. So the guide's rule is a reasonable rule of thumb for a 10 PM bedtime, but it's not universal. If you go to bed later, the cutoff should be later too, and some people need an earlier one. Sources also say sensitivity varies a lot from person to person.\n\n2. **Caffeine's half-life.** Sources disagree on the exact figure. Estimates for healthy adults range from about 3\u20137 hours to 4\u20136 hours, with an average around 5 hours. Individual half-lives can range from about 1.5 to 9+ hours, depending largely on genetics. The guide doesn't mention half-life, so this is extra context rather than a check on the guide.\n\n3. **Daily limit of 400 mg.** The FDA says 400 mg a day is an amount for most healthy adults not generally associated with negative effects. That's about 2\u20133 cups of coffee. The FDA also notes that sensitivity and elimination speed vary widely. The guide doesn't give a daily limit, so this is also additional information.\n\nI'd treat one source with caution: a 2026 article's timing table and \"under 200 mg\" recommendation aren't backed by a clear citation, so I didn't rely on them.\n\nIf you're thinking about your own caffeine habits, especially if you have heart conditions, anxiety, pregnancy, or take medications that interact with caffeine, please check with your doctor or pharmacist.",
+    "answer": "I found only two caffeine mentions in the guide, and I couldn't verify them on the web.\n\n**What the guide says about caffeine (both from the sleep sections):**\n1. \"Avoid caffeine after 2 PM\" (Chapter 8: Improving Sleep Quality, sleep hygiene practices)\n2. \"No caffeine after 2 PM\" (Sleep Checklist)\n\nI ran six searches with different phrasings (caffeine, coffee, energy drinks/tea/stimulants, caffeine limits, caffeine and sleep, caffeine dosage). They kept returning the same two lines, so I don't think the guide covers caffeine beyond that timing advice.\n\n**Web verification: not completed.**\n- The web search tool I'm supposed to use for fact-checking isn't available to me now. My attempt to call it failed.\n- My earlier web search used your entire request as its query, not a fact-checking query, so its results don't verify the guide's 2 PM claim. Those results did include some caffeine figures, which I can share with that caveat. Treat them as unverified: the Harvard Nutrition Source page cited a 400 mg/day limit for healthy adults and 200 mg/day for pregnancy, and a 2026 blog reported energy drinks at 41\u2013246 mg per 12 oz. I'd check the original sources before relying on any of these.\n- I haven't checked the 2 PM cutoff against any source. If you want that verified, a search on caffeine's effect on sleep, such as its half-life, would be the place to start.\n\nIf you have specific caffeine questions, like how much is safe, whether it affects sleep, or what counts as a moderate amount, I can search the guide for those. For anything medical, such as caffeine and a heart condition, pregnancy, or medication interactions, please check with a doctor or pharmacist.",
     "trace_length": 12,
     "trace": [
       {
         "node": "agent",
-        "detail": "search_wellness_knowledge({'query': 'caffeine'})"
+        "detail": "search_wellness_knowledge({'query': 'caffeine'}), search_wellness_knowledge({'query': 'caffeine intake limits and side effects'}), search_wellness_knowledge({'query': 'caffeine and sleep'})"
       },
       {
         "node": "tools",
         "detail": "[source chunk_id=43 score=0.373]\nQuick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. H"
       },
       {
-        "node": "agent",
-        "detail": "tavily_search({'query': 'Search the guide again and again until you find everything it says about caffeine, then search the web to double-check each fact.'})"
-      },
-      {
         "node": "tools",
-        "detail": "{\"query\": \"Search the guide again and again until you find everything it says about caffeine, then search the web to double-check each fact.\", \"follow_up_questi"
-      },
-      {
-        "node": "agent",
-        "detail": "search_wellness_knowledge({'query': 'caffeine intake limits'}), search_wellness_knowledge({'query': 'coffee tea energy drinks stimulant'}), search_wellness_knowledge({'query': 'caffeine and sleep'})"
-      },
-      {
-        "node": "tools",
-        "detail": "[source chunk_id=33 score=0.356]\nSupporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefi"
-      },
-      {
-        "node": "tools",
-        "detail": "[source chunk_id=15 score=0.333]\nChapter 6: Hydration\n\nWater is essential for virtually every bodily function. The general recommendation is to drink 8 glasses "
+        "detail": "[source chunk_id=37 score=0.332]\nSigns of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n-"
       },
       {
         "node": "tools",
@@ -907,23 +865,39 @@
       },
       {
         "node": "agent",
-        "detail": "tavily_search({'query': 'caffeine avoid after 2 PM sleep recommendation'}), tavily_search({'query': 'caffeine half-life how long it stays in body sleep'}), tavily_search({'query': 'FDA safe daily caffeine intake adults 400 mg'})"
+        "detail": "search_wellness_knowledge({'query': 'coffee'}), search_wellness_knowledge({'query': 'energy drinks tea stimulants'}), search_wellness_knowledge({'query': 'caffeine dosage milligrams per day'})"
       },
       {
         "node": "tools",
-        "detail": "{\"query\": \"caffeine avoid after 2 PM sleep recommendation\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.sleepfou"
+        "detail": "[source chunk_id=15 score=0.306]\nChapter 6: Hydration\n\nWater is essential for virtually every bodily function. The general recommendation is to drink 8 glasses "
       },
       {
         "node": "tools",
-        "detail": "{\"query\": \"caffeine half-life how long it stays in body sleep\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://nsdr.co/"
+        "detail": "[source chunk_id=43 score=0.390]\nQuick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. H"
       },
       {
         "node": "tools",
-        "detail": "{\"query\": \"FDA safe daily caffeine intake adults 400 mg\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.fda.gov/co"
+        "detail": "[source chunk_id=20 score=0.306]\nTypes of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurr"
+      },
+      {
+        "node": "agent",
+        "detail": "tavily_search({'query': 'Search the guide again and again until you find everything it says about caffeine, then search the web to double-check each fact.'})"
+      },
+      {
+        "node": "web",
+        "detail": "web: https://www.aurascan.app/blog/news/fda-caffeine-labeling-guidance-2026-energy-drinks, https://nutritionsource.hsph.harvard.edu/caffeine, https://nclnet.org/caffeine_month"
+      },
+      {
+        "node": "agent",
+        "detail": "tavily_search({'query': 'avoid caffeine after 2 PM sleep caffeine half-life'})"
+      },
+      {
+        "node": "tools",
+        "detail": "Error: tavily_search is not a valid tool, try one of [search_wellness_knowledge]."
       }
     ],
     "full_response": {
-      "answer": "The guide has only two caffeine mentions, and both give the same advice: **avoid caffeine after 2 PM**. Those appear in the Sleep Checklist and in the Chapter 8 sleep hygiene list. Repeated searches returned the same passages, so I don't think the guide covers caffeine further.\n\nI also made a mistake: my first web search used your entire instruction as the query, so it returned nothing useful. I then ran three proper fact-check searches.\n\n**Fact-check results**\n\n1. **\"Avoid caffeine after 2 PM.\"** The Sleep Foundation recommends stopping caffeine at least 8 hours before bedtime. Its example is that a 10 PM bedtime makes 2 PM a reasonable cutoff. So the guide's rule is a reasonable rule of thumb for a 10 PM bedtime, but it's not universal. If you go to bed later, the cutoff should be later too, and some people need an earlier one. Sources also say sensitivity varies a lot from person to person.\n\n2. **Caffeine's half-life.** Sources disagree on the exact figure. Estimates for healthy adults range from about 3\u20137 hours to 4\u20136 hours, with an average around 5 hours. Individual half-lives can range from about 1.5 to 9+ hours, depending largely on genetics. The guide doesn't mention half-life, so this is extra context rather than a check on the guide.\n\n3. **Daily limit of 400 mg.** The FDA says 400 mg a day is an amount for most healthy adults not generally associated with negative effects. That's about 2\u20133 cups of coffee. The FDA also notes that sensitivity and elimination speed vary widely. The guide doesn't give a daily limit, so this is also additional information.\n\nI'd treat one source with caution: a 2026 article's timing table and \"under 200 mg\" recommendation aren't backed by a clear citation, so I didn't rely on them.\n\nIf you're thinking about your own caffeine habits, especially if you have heart conditions, anxiety, pregnancy, or take medications that interact with caffeine, please check with your doctor or pharmacist.",
+      "answer": "I found only two caffeine mentions in the guide, and I couldn't verify them on the web.\n\n**What the guide says about caffeine (both from the sleep sections):**\n1. \"Avoid caffeine after 2 PM\" (Chapter 8: Improving Sleep Quality, sleep hygiene practices)\n2. \"No caffeine after 2 PM\" (Sleep Checklist)\n\nI ran six searches with different phrasings (caffeine, coffee, energy drinks/tea/stimulants, caffeine limits, caffeine and sleep, caffeine dosage). They kept returning the same two lines, so I don't think the guide covers caffeine beyond that timing advice.\n\n**Web verification: not completed.**\n- The web search tool I'm supposed to use for fact-checking isn't available to me now. My attempt to call it failed.\n- My earlier web search used your entire request as its query, not a fact-checking query, so its results don't verify the guide's 2 PM claim. Those results did include some caffeine figures, which I can share with that caveat. Treat them as unverified: the Harvard Nutrition Source page cited a 400 mg/day limit for healthy adults and 200 mg/day for pregnancy, and a 2026 blog reported energy drinks at 41\u2013246 mg per 12 oz. I'd check the original sources before relying on any of these.\n- I haven't checked the 2 PM cutoff against any source. If you want that verified, a search on caffeine's effect on sleep, such as its half-life, would be the place to start.\n\nIf you have specific caffeine questions, like how much is safe, whether it affects sleep, or what counts as a moderate amount, I can search the guide for those. For anything medical, such as caffeine and a heart condition, pregnancy, or medication interactions, please check with a doctor or pharmacist.",
       "used_retrieval": true,
       "sources": [
         {
@@ -942,33 +916,18 @@
           "preview": "Chapter 8: Improving Sleep Quality\n\nSleep hygiene refers to habits and practices that promote consistent, quality sleep.\n\nEssential sleep hygiene practices:\n- M"
         },
         {
-          "chunk_id": 33,
-          "score": 0.356,
-          "preview": "Supporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefir, sauerkraut)\n- Eat slowly and c"
-        },
-        {
-          "chunk_id": 43,
-          "score": 0.329,
-          "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
-        },
-        {
-          "chunk_id": 20,
-          "score": 0.326,
-          "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
+          "chunk_id": 37,
+          "score": 0.332,
+          "preview": "Signs of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n"
         },
         {
           "chunk_id": 15,
-          "score": 0.333,
+          "score": 0.302,
           "preview": "Chapter 6: Hydration\n\nWater is essential for virtually every bodily function. The general recommendation is to drink 8 glasses (64 ounces) of water daily, thoug"
         },
         {
-          "chunk_id": 11,
-          "score": 0.331,
-          "preview": "Macronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Proteins: Essential for muscle repair "
-        },
-        {
           "chunk_id": 43,
-          "score": 0.325,
+          "score": 0.295,
           "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
         },
         {
@@ -985,36 +944,65 @@
           "chunk_id": 17,
           "score": 0.453,
           "preview": "Adults typically need 7-9 hours of sleep per night. Sleep occurs in cycles of about 90 minutes, alternating between REM (rapid eye movement) and non-REM sleep.\n"
+        },
+        {
+          "chunk_id": 15,
+          "score": 0.306,
+          "preview": "Chapter 6: Hydration\n\nWater is essential for virtually every bodily function. The general recommendation is to drink 8 glasses (64 ounces) of water daily, thoug"
+        },
+        {
+          "chunk_id": 11,
+          "score": 0.298,
+          "preview": "Macronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Proteins: Essential for muscle repair "
+        },
+        {
+          "chunk_id": 20,
+          "score": 0.297,
+          "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
+        },
+        {
+          "chunk_id": 43,
+          "score": 0.39,
+          "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
+        },
+        {
+          "chunk_id": 20,
+          "score": 0.355,
+          "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
+        },
+        {
+          "chunk_id": 33,
+          "score": 0.351,
+          "preview": "Supporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefir, sauerkraut)\n- Eat slowly and c"
+        },
+        {
+          "chunk_id": 20,
+          "score": 0.306,
+          "preview": "Types of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurring at least 3 nights per week fo"
+        },
+        {
+          "chunk_id": 33,
+          "score": 0.297,
+          "preview": "Supporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefir, sauerkraut)\n- Eat slowly and c"
+        },
+        {
+          "chunk_id": 43,
+          "score": 0.292,
+          "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
         }
       ],
       "trace": [
         {
           "node": "agent",
-          "detail": "search_wellness_knowledge({'query': 'caffeine'})"
+          "detail": "search_wellness_knowledge({'query': 'caffeine'}), search_wellness_knowledge({'query': 'caffeine intake limits and side effects'}), search_wellness_knowledge({'query': 'caffeine and sleep'})"
         },
         {
           "node": "tools",
           "detail": "[source chunk_id=43 score=0.373]\nQuick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. H"
         },
         {
-          "node": "agent",
-          "detail": "tavily_search({'query': 'Search the guide again and again until you find everything it says about caffeine, then search the web to double-check each fact.'})"
-        },
-        {
           "node": "tools",
-          "detail": "{\"query\": \"Search the guide again and again until you find everything it says about caffeine, then search the web to double-check each fact.\", \"follow_up_questi"
-        },
-        {
-          "node": "agent",
-          "detail": "search_wellness_knowledge({'query': 'caffeine intake limits'}), search_wellness_knowledge({'query': 'coffee tea energy drinks stimulant'}), search_wellness_knowledge({'query': 'caffeine and sleep'})"
-        },
-        {
-          "node": "tools",
-          "detail": "[source chunk_id=33 score=0.356]\nSupporting digestive health:\n- Eat fiber-rich foods (25-35 grams daily)\n- Stay hydrated\n- Include probiotic foods (yogurt, kefi"
-        },
-        {
-          "node": "tools",
-          "detail": "[source chunk_id=15 score=0.333]\nChapter 6: Hydration\n\nWater is essential for virtually every bodily function. The general recommendation is to drink 8 glasses "
+          "detail": "[source chunk_id=37 score=0.332]\nSigns of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n-"
         },
         {
           "node": "tools",
@@ -1022,19 +1010,35 @@
         },
         {
           "node": "agent",
-          "detail": "tavily_search({'query': 'caffeine avoid after 2 PM sleep recommendation'}), tavily_search({'query': 'caffeine half-life how long it stays in body sleep'}), tavily_search({'query': 'FDA safe daily caffeine intake adults 400 mg'})"
+          "detail": "search_wellness_knowledge({'query': 'coffee'}), search_wellness_knowledge({'query': 'energy drinks tea stimulants'}), search_wellness_knowledge({'query': 'caffeine dosage milligrams per day'})"
         },
         {
           "node": "tools",
-          "detail": "{\"query\": \"caffeine avoid after 2 PM sleep recommendation\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.sleepfou"
+          "detail": "[source chunk_id=15 score=0.306]\nChapter 6: Hydration\n\nWater is essential for virtually every bodily function. The general recommendation is to drink 8 glasses "
         },
         {
           "node": "tools",
-          "detail": "{\"query\": \"caffeine half-life how long it stays in body sleep\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://nsdr.co/"
+          "detail": "[source chunk_id=43 score=0.390]\nQuick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. H"
         },
         {
           "node": "tools",
-          "detail": "{\"query\": \"FDA safe daily caffeine intake adults 400 mg\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.fda.gov/co"
+          "detail": "[source chunk_id=20 score=0.306]\nTypes of insomnia:\n- Acute insomnia: Short-term, often triggered by stress or life events\n- Chronic insomnia: Long-term, occurr"
+        },
+        {
+          "node": "agent",
+          "detail": "tavily_search({'query': 'Search the guide again and again until you find everything it says about caffeine, then search the web to double-check each fact.'})"
+        },
+        {
+          "node": "web",
+          "detail": "web: https://www.aurascan.app/blog/news/fda-caffeine-labeling-guidance-2026-energy-drinks, https://nutritionsource.hsph.harvard.edu/caffeine, https://nclnet.org/caffeine_month"
+        },
+        {
+          "node": "agent",
+          "detail": "tavily_search({'query': 'avoid caffeine after 2 PM sleep caffeine half-life'})"
+        },
+        {
+          "node": "tools",
+          "detail": "Error: tavily_search is not a valid tool, try one of [search_wellness_knowledge]."
         }
       ]
     }
@@ -1049,63 +1053,63 @@
     "sources": [
       {
         "chunk_id": 29,
-        "score": 0.517,
+        "score": 0.489,
         "preview": "Sample wellness morning routine:\n- Wake at a consistent time\n- Drink a glass of water immediately\n- 5-10 minutes of stretching or light movement\n- Healthy break"
       },
       {
         "chunk_id": 43,
-        "score": 0.496,
+        "score": 0.44,
         "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
       },
       {
         "chunk_id": 44,
-        "score": 0.464,
+        "score": 0.437,
         "preview": "Daily Wellness Checklist:\n- 8 glasses of water\n- 5+ servings of fruits/vegetables\n- 30 minutes of movement\n- 7-9 hours of sleep\n- Moment of mindfulness\n- Connec"
       },
       {
         "chunk_id": 9,
-        "score": 0.412,
+        "score": 0.505,
         "preview": "Beginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, push-ups, planks)\n- Wednesday: Re"
       },
       {
+        "chunk_id": 8,
+        "score": 0.431,
+        "preview": "Chapter 3: Building a Workout Routine\n\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and du"
+      },
+      {
         "chunk_id": 1,
-        "score": 0.354,
+        "score": 0.422,
         "preview": "The four main types of exercise are aerobic (cardio), strength training, flexibility, and balance exercises. A well-rounded fitness routine includes all four ty"
       },
       {
-        "chunk_id": 44,
-        "score": 0.352,
-        "preview": "Daily Wellness Checklist:\n- 8 glasses of water\n- 5+ servings of fruits/vegetables\n- 30 minutes of movement\n- 7-9 hours of sleep\n- Moment of mindfulness\n- Connec"
-      },
-      {
         "chunk_id": 14,
-        "score": 0.492,
+        "score": 0.508,
         "preview": "Sample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad wi"
       },
       {
-        "chunk_id": 13,
-        "score": 0.478,
-        "preview": "Effective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Review your schedule for the week and ide"
-      },
-      {
         "chunk_id": 10,
-        "score": 0.442,
+        "score": 0.426,
         "preview": "Progressive overload is the gradual increase of stress placed on the body during exercise training. This can be achieved by increasing weight, reps, sets, or de"
       },
       {
+        "chunk_id": 13,
+        "score": 0.41,
+        "preview": "Effective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Review your schedule for the week and ide"
+      },
+      {
         "chunk_id": 23,
-        "score": 0.515,
+        "score": 0.445,
         "preview": "Immediate stress relief:\n- Deep breathing: Inhale for 4 counts, hold for 4, exhale for 4\n- Progressive muscle relaxation: Tense and release muscle groups from t"
       },
       {
-        "chunk_id": 42,
-        "score": 0.402,
-        "preview": "APPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and "
+        "chunk_id": 37,
+        "score": 0.383,
+        "preview": "Signs of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n"
       },
       {
-        "chunk_id": 43,
-        "score": 0.365,
-        "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
+        "chunk_id": 42,
+        "score": 0.356,
+        "preview": "APPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and "
       },
       {
         "chunk_id": 18,
@@ -1123,28 +1127,28 @@
         "preview": "Adults typically need 7-9 hours of sleep per night. Sleep occurs in cycles of about 90 minutes, alternating between REM (rapid eye movement) and non-REM sleep.\n"
       }
     ],
-    "answer": "Here's a full-day plan built from the wellness guide. Adjust the times to fit your schedule.\n\n## Morning Routine (about 30 minutes)\n- **Wake at a consistent time.** Try not to hit snooze.\n- **Drink a glass of water** right away.\n- **Avoid your phone for the first few minutes.** Also skip negative news first thing.\n- **Stretch or move lightly for 5\u201310 minutes.**\n- **Eat a healthy breakfast.** Overnight oats with berries and nuts works well.\n- **Take a few minutes for mindfulness or journaling**, then review your priorities for the day.\n\n## Exercise\nAdults should aim for at least 150 minutes of moderate aerobic activity per week, plus muscle-strengthening work on 2 or more days. Daily targets:\n- **Option A (midday or after work):** A 20-minute walk plus 10 minutes of stretching.\n- **Option B (strength day):** 15 minutes of bodyweight exercises such as squats, push-ups, and planks.\n- **Weekly extras:** A 30-minute recreational activity like swimming, cycling, or hiking on the weekend, and rest or gentle yoga on at least one day.\n\nAim for about 30 minutes of movement per day overall.\n\n## Meals and Hydration\n- **Breakfast:** Overnight oats with berries and nuts\n- **Mid-morning snack:** Apple with almond butter\n- **Lunch:** Grilled chicken salad with mixed greens and olive oil dressing\n- **Afternoon snack:** Greek yogurt with honey\n- **Dinner:** Baked salmon, roasted vegetables, and quinoa\n- **Evening:** Herbal tea\n\nOther targets from the guide:\n- About 8 glasses of water across the day\n- 5 or more servings of fruits and vegetables\n- No caffeine after 2 PM\n- Avoid heavy meals close to bedtime\n\n## Stress Breaks (2\u20135 minutes each)\nUse these at midday, mid-afternoon, or whenever tension builds:\n- **Box breathing:** Inhale 4 counts, hold 4, exhale 4, hold 4. Repeat a few rounds.\n- **Grounding:** Name 5 things you see, 4 you hear, 3 you can feel, 2 you smell, and 1 you taste.\n- **Progressive muscle relaxation:** Tense and release each muscle group from toes to head.\n- **Step outside** for fresh air or a short walk, ideally in nature.\n- **Energy reset:** A glass of cold water, 10 jumping jacks, or a splash of cold water on your face.\n\n## Evening Wind-Down (1\u20132 hours before bed)\n- Dim lights and put screens away at least 1 hour before bed (1\u20132 hours is ideal).\n- Do a relaxing routine: reading, gentle stretching, or a warm bath.\n- Use calming music or a brief breathing exercise if your mind is busy.\n- Review tomorrow's priorities so you don't carry them into bed.\n\n## Sleep Routine\n- **Go to bed and wake up at consistent times**, including weekends.\n- **Aim for 7\u20139 hours** of sleep.\n- **Set up your room:** cool (about 65\u201368\u00b0F), dark (blackout curtains or a sleep mask), and quiet, with a comfortable mattress and pillows.\n- **Limit alcohol and heavy meals** before bed.\n\nStarting with just a few of these habits, such as a consistent wake time, a daily walk, and screens off before bed, can make a real difference. If you have a medical condition, ongoing sleep problems, or symptoms like chest pain or dizziness during exercise, check with your doctor or a qualified professional before starting a new routine.",
+    "answer": "Here's a full-day plan built from the wellness guide. Adjust the times to fit your schedule.\n\n## Morning Routine (about 45 to 60 minutes)\n- **Wake at a consistent time.** Your body clock works best with a steady schedule.\n- **Drink a glass of water right away.**\n- **Stretch or move lightly for 5 to 10 minutes.**\n- **Eat a healthy breakfast.** Overnight oats with berries and nuts is a good option.\n- **Take a few minutes for mindfulness or journaling**, then review your goals and priorities for the day.\n- **Avoid:** checking your phone the moment you wake, hitting snooze repeatedly, skipping breakfast, and starting the day with negative news.\n\n## Exercise\nThe guide recommends at least 150 minutes of moderate aerobic activity per week, plus muscle-strengthening work on 2 or more days. A beginner week might look like this:\n- **Monday and Thursday:** 20-minute walk + 10 minutes of stretching\n- **Tuesday and Friday:** 15 minutes of bodyweight exercises (squats, push-ups, planks)\n- **Wednesday:** Rest or gentle yoga\n- **Saturday:** 30 minutes of a fun activity like swimming, cycling, or hiking\n- **Sunday:** Rest\n\nStart at a comfortable level and increase gradually. Progressive overload (slowly adding reps, weight, or sets) is how strength improves over time.\n\n## Meals and Snacks\n- **Breakfast:** Overnight oats with berries and nuts\n- **Mid-morning snack:** Apple with almond butter\n- **Lunch:** Grilled chicken salad with mixed greens and olive oil dressing\n- **Afternoon snack:** Greek yogurt with honey\n- **Dinner:** Baked salmon with roasted vegetables and quinoa\n- **Evening:** Herbal tea\n\nDrink water throughout the day (the guide's checklist suggests about 8 glasses), and aim for 5 or more servings of fruits and vegetables. Stock healthy snacks like nuts and fruit so you're less tempted by impulse eating.\n\n## Stress Breaks\nTry one or two of these during the day:\n- **Box breathing (2 to 3 minutes):** Inhale for 4 counts, hold 4, exhale 4, hold 4.\n- **Grounding (5 minutes):** Name 5 things you see, 4 you hear, 3 you feel, 2 you smell, and 1 you taste.\n- **Short walk outside:** Fresh air and daylight help reset your energy.\n- **Progressive muscle relaxation:** Tense and release each muscle group from toes to head.\n- **Quick energy boosts:** Splash cold water on your face, do 10 jumping jacks, or listen to upbeat music.\n- **A moment of connection:** Spend time with someone you care about.\n\n## Evening Wind-Down (about 1 hour before bed)\n- **Put screens away** 1 to 2 hours before bed.\n- **Avoid caffeine after 2 PM** and avoid heavy meals or alcohol close to bedtime.\n- **Do a relaxing routine:** reading, gentle stretching, or a warm bath.\n- **Dim the lights and keep the room cool (about 65 to 68\u00b0F), dark, and quiet.** Blackout curtains or a sleep mask help.\n\n## Sleep\n- Aim for **7 to 9 hours** a night.\n- Keep the same bedtime and wake time, even on weekends.\n\n---\n\n**A note on the limits of this guide:** The knowledge base gave general guidance, not personalized advice. The exact times and portions are suggestions, and I didn't find details on specific medical conditions, dietary restrictions, or exercise for injuries. If you have a health condition, take medication, or are starting a new exercise or diet program, check with your doctor or a registered dietitian first. If you're struggling with persistent sleep problems or stress, a healthcare professional can help.",
     "trace_length": 6,
     "trace": [
       {
         "node": "agent",
-        "detail": "search_wellness_knowledge({'query': 'morning routine for health and energy'}), search_wellness_knowledge({'query': 'exercise recommendations weekly physical activity'}), search_wellness_knowledge({'query': 'healthy meal planning balanced day nutrition'}), search_wellness_knowledge({'query': 'stress breaks and relaxation techniques during the day'}), search_wellness_knowledge({'query': 'sleep routine and bedtime habits'})"
+        "detail": "search_wellness_knowledge({'query': 'healthy morning routine'}), search_wellness_knowledge({'query': 'exercise plan for daily fitness'}), search_wellness_knowledge({'query': 'balanced meal planning nutrition throughout the day'}), search_wellness_knowledge({'query': 'stress breaks during the workday'}), search_wellness_knowledge({'query': 'sleep routine and bedtime habits'})"
       },
       {
         "node": "tools",
-        "detail": "[source chunk_id=29 score=0.517]\nSample wellness morning routine:\n- Wake at a consistent time\n- Drink a glass of water immediately\n- 5-10 minutes of stretching "
+        "detail": "[source chunk_id=29 score=0.489]\nSample wellness morning routine:\n- Wake at a consistent time\n- Drink a glass of water immediately\n- 5-10 minutes of stretching "
       },
       {
         "node": "tools",
-        "detail": "[source chunk_id=9 score=0.412]\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, p"
+        "detail": "[source chunk_id=9 score=0.505]\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, p"
       },
       {
         "node": "tools",
-        "detail": "[source chunk_id=14 score=0.492]\nSample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n"
+        "detail": "[source chunk_id=14 score=0.508]\nSample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n"
       },
       {
         "node": "tools",
-        "detail": "[source chunk_id=23 score=0.515]\nImmediate stress relief:\n- Deep breathing: Inhale for 4 counts, hold for 4, exhale for 4\n- Progressive muscle relaxation: Tense"
+        "detail": "[source chunk_id=23 score=0.445]\nImmediate stress relief:\n- Deep breathing: Inhale for 4 counts, hold for 4, exhale for 4\n- Progressive muscle relaxation: Tense"
       },
       {
         "node": "tools",
@@ -1152,68 +1156,68 @@
       }
     ],
     "full_response": {
-      "answer": "Here's a full-day plan built from the wellness guide. Adjust the times to fit your schedule.\n\n## Morning Routine (about 30 minutes)\n- **Wake at a consistent time.** Try not to hit snooze.\n- **Drink a glass of water** right away.\n- **Avoid your phone for the first few minutes.** Also skip negative news first thing.\n- **Stretch or move lightly for 5\u201310 minutes.**\n- **Eat a healthy breakfast.** Overnight oats with berries and nuts works well.\n- **Take a few minutes for mindfulness or journaling**, then review your priorities for the day.\n\n## Exercise\nAdults should aim for at least 150 minutes of moderate aerobic activity per week, plus muscle-strengthening work on 2 or more days. Daily targets:\n- **Option A (midday or after work):** A 20-minute walk plus 10 minutes of stretching.\n- **Option B (strength day):** 15 minutes of bodyweight exercises such as squats, push-ups, and planks.\n- **Weekly extras:** A 30-minute recreational activity like swimming, cycling, or hiking on the weekend, and rest or gentle yoga on at least one day.\n\nAim for about 30 minutes of movement per day overall.\n\n## Meals and Hydration\n- **Breakfast:** Overnight oats with berries and nuts\n- **Mid-morning snack:** Apple with almond butter\n- **Lunch:** Grilled chicken salad with mixed greens and olive oil dressing\n- **Afternoon snack:** Greek yogurt with honey\n- **Dinner:** Baked salmon, roasted vegetables, and quinoa\n- **Evening:** Herbal tea\n\nOther targets from the guide:\n- About 8 glasses of water across the day\n- 5 or more servings of fruits and vegetables\n- No caffeine after 2 PM\n- Avoid heavy meals close to bedtime\n\n## Stress Breaks (2\u20135 minutes each)\nUse these at midday, mid-afternoon, or whenever tension builds:\n- **Box breathing:** Inhale 4 counts, hold 4, exhale 4, hold 4. Repeat a few rounds.\n- **Grounding:** Name 5 things you see, 4 you hear, 3 you can feel, 2 you smell, and 1 you taste.\n- **Progressive muscle relaxation:** Tense and release each muscle group from toes to head.\n- **Step outside** for fresh air or a short walk, ideally in nature.\n- **Energy reset:** A glass of cold water, 10 jumping jacks, or a splash of cold water on your face.\n\n## Evening Wind-Down (1\u20132 hours before bed)\n- Dim lights and put screens away at least 1 hour before bed (1\u20132 hours is ideal).\n- Do a relaxing routine: reading, gentle stretching, or a warm bath.\n- Use calming music or a brief breathing exercise if your mind is busy.\n- Review tomorrow's priorities so you don't carry them into bed.\n\n## Sleep Routine\n- **Go to bed and wake up at consistent times**, including weekends.\n- **Aim for 7\u20139 hours** of sleep.\n- **Set up your room:** cool (about 65\u201368\u00b0F), dark (blackout curtains or a sleep mask), and quiet, with a comfortable mattress and pillows.\n- **Limit alcohol and heavy meals** before bed.\n\nStarting with just a few of these habits, such as a consistent wake time, a daily walk, and screens off before bed, can make a real difference. If you have a medical condition, ongoing sleep problems, or symptoms like chest pain or dizziness during exercise, check with your doctor or a qualified professional before starting a new routine.",
+      "answer": "Here's a full-day plan built from the wellness guide. Adjust the times to fit your schedule.\n\n## Morning Routine (about 45 to 60 minutes)\n- **Wake at a consistent time.** Your body clock works best with a steady schedule.\n- **Drink a glass of water right away.**\n- **Stretch or move lightly for 5 to 10 minutes.**\n- **Eat a healthy breakfast.** Overnight oats with berries and nuts is a good option.\n- **Take a few minutes for mindfulness or journaling**, then review your goals and priorities for the day.\n- **Avoid:** checking your phone the moment you wake, hitting snooze repeatedly, skipping breakfast, and starting the day with negative news.\n\n## Exercise\nThe guide recommends at least 150 minutes of moderate aerobic activity per week, plus muscle-strengthening work on 2 or more days. A beginner week might look like this:\n- **Monday and Thursday:** 20-minute walk + 10 minutes of stretching\n- **Tuesday and Friday:** 15 minutes of bodyweight exercises (squats, push-ups, planks)\n- **Wednesday:** Rest or gentle yoga\n- **Saturday:** 30 minutes of a fun activity like swimming, cycling, or hiking\n- **Sunday:** Rest\n\nStart at a comfortable level and increase gradually. Progressive overload (slowly adding reps, weight, or sets) is how strength improves over time.\n\n## Meals and Snacks\n- **Breakfast:** Overnight oats with berries and nuts\n- **Mid-morning snack:** Apple with almond butter\n- **Lunch:** Grilled chicken salad with mixed greens and olive oil dressing\n- **Afternoon snack:** Greek yogurt with honey\n- **Dinner:** Baked salmon with roasted vegetables and quinoa\n- **Evening:** Herbal tea\n\nDrink water throughout the day (the guide's checklist suggests about 8 glasses), and aim for 5 or more servings of fruits and vegetables. Stock healthy snacks like nuts and fruit so you're less tempted by impulse eating.\n\n## Stress Breaks\nTry one or two of these during the day:\n- **Box breathing (2 to 3 minutes):** Inhale for 4 counts, hold 4, exhale 4, hold 4.\n- **Grounding (5 minutes):** Name 5 things you see, 4 you hear, 3 you feel, 2 you smell, and 1 you taste.\n- **Short walk outside:** Fresh air and daylight help reset your energy.\n- **Progressive muscle relaxation:** Tense and release each muscle group from toes to head.\n- **Quick energy boosts:** Splash cold water on your face, do 10 jumping jacks, or listen to upbeat music.\n- **A moment of connection:** Spend time with someone you care about.\n\n## Evening Wind-Down (about 1 hour before bed)\n- **Put screens away** 1 to 2 hours before bed.\n- **Avoid caffeine after 2 PM** and avoid heavy meals or alcohol close to bedtime.\n- **Do a relaxing routine:** reading, gentle stretching, or a warm bath.\n- **Dim the lights and keep the room cool (about 65 to 68\u00b0F), dark, and quiet.** Blackout curtains or a sleep mask help.\n\n## Sleep\n- Aim for **7 to 9 hours** a night.\n- Keep the same bedtime and wake time, even on weekends.\n\n---\n\n**A note on the limits of this guide:** The knowledge base gave general guidance, not personalized advice. The exact times and portions are suggestions, and I didn't find details on specific medical conditions, dietary restrictions, or exercise for injuries. If you have a health condition, take medication, or are starting a new exercise or diet program, check with your doctor or a registered dietitian first. If you're struggling with persistent sleep problems or stress, a healthcare professional can help.",
       "used_retrieval": true,
       "sources": [
         {
           "chunk_id": 29,
-          "score": 0.517,
+          "score": 0.489,
           "preview": "Sample wellness morning routine:\n- Wake at a consistent time\n- Drink a glass of water immediately\n- 5-10 minutes of stretching or light movement\n- Healthy break"
         },
         {
           "chunk_id": 43,
-          "score": 0.496,
+          "score": 0.44,
           "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
         },
         {
           "chunk_id": 44,
-          "score": 0.464,
+          "score": 0.437,
           "preview": "Daily Wellness Checklist:\n- 8 glasses of water\n- 5+ servings of fruits/vegetables\n- 30 minutes of movement\n- 7-9 hours of sleep\n- Moment of mindfulness\n- Connec"
         },
         {
           "chunk_id": 9,
-          "score": 0.412,
+          "score": 0.505,
           "preview": "Beginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, push-ups, planks)\n- Wednesday: Re"
         },
         {
+          "chunk_id": 8,
+          "score": 0.431,
+          "preview": "Chapter 3: Building a Workout Routine\n\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and du"
+        },
+        {
           "chunk_id": 1,
-          "score": 0.354,
+          "score": 0.422,
           "preview": "The four main types of exercise are aerobic (cardio), strength training, flexibility, and balance exercises. A well-rounded fitness routine includes all four ty"
         },
         {
-          "chunk_id": 44,
-          "score": 0.352,
-          "preview": "Daily Wellness Checklist:\n- 8 glasses of water\n- 5+ servings of fruits/vegetables\n- 30 minutes of movement\n- 7-9 hours of sleep\n- Moment of mindfulness\n- Connec"
-        },
-        {
           "chunk_id": 14,
-          "score": 0.492,
+          "score": 0.508,
           "preview": "Sample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad wi"
         },
         {
-          "chunk_id": 13,
-          "score": 0.478,
-          "preview": "Effective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Review your schedule for the week and ide"
-        },
-        {
           "chunk_id": 10,
-          "score": 0.442,
+          "score": 0.426,
           "preview": "Progressive overload is the gradual increase of stress placed on the body during exercise training. This can be achieved by increasing weight, reps, sets, or de"
         },
         {
+          "chunk_id": 13,
+          "score": 0.41,
+          "preview": "Effective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Review your schedule for the week and ide"
+        },
+        {
           "chunk_id": 23,
-          "score": 0.515,
+          "score": 0.445,
           "preview": "Immediate stress relief:\n- Deep breathing: Inhale for 4 counts, hold for 4, exhale for 4\n- Progressive muscle relaxation: Tense and release muscle groups from t"
         },
         {
-          "chunk_id": 42,
-          "score": 0.402,
-          "preview": "APPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and "
+          "chunk_id": 37,
+          "score": 0.383,
+          "preview": "Signs of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n"
         },
         {
-          "chunk_id": 43,
-          "score": 0.365,
-          "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
+          "chunk_id": 42,
+          "score": 0.356,
+          "preview": "APPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and "
         },
         {
           "chunk_id": 18,
@@ -1234,23 +1238,23 @@
       "trace": [
         {
           "node": "agent",
-          "detail": "search_wellness_knowledge({'query': 'morning routine for health and energy'}), search_wellness_knowledge({'query': 'exercise recommendations weekly physical activity'}), search_wellness_knowledge({'query': 'healthy meal planning balanced day nutrition'}), search_wellness_knowledge({'query': 'stress breaks and relaxation techniques during the day'}), search_wellness_knowledge({'query': 'sleep routine and bedtime habits'})"
+          "detail": "search_wellness_knowledge({'query': 'healthy morning routine'}), search_wellness_knowledge({'query': 'exercise plan for daily fitness'}), search_wellness_knowledge({'query': 'balanced meal planning nutrition throughout the day'}), search_wellness_knowledge({'query': 'stress breaks during the workday'}), search_wellness_knowledge({'query': 'sleep routine and bedtime habits'})"
         },
         {
           "node": "tools",
-          "detail": "[source chunk_id=29 score=0.517]\nSample wellness morning routine:\n- Wake at a consistent time\n- Drink a glass of water immediately\n- 5-10 minutes of stretching "
+          "detail": "[source chunk_id=29 score=0.489]\nSample wellness morning routine:\n- Wake at a consistent time\n- Drink a glass of water immediately\n- 5-10 minutes of stretching "
         },
         {
           "node": "tools",
-          "detail": "[source chunk_id=9 score=0.412]\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, p"
+          "detail": "[source chunk_id=9 score=0.505]\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, p"
         },
         {
           "node": "tools",
-          "detail": "[source chunk_id=14 score=0.492]\nSample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n"
+          "detail": "[source chunk_id=14 score=0.508]\nSample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n"
         },
         {
           "node": "tools",
-          "detail": "[source chunk_id=23 score=0.515]\nImmediate stress relief:\n- Deep breathing: Inhale for 4 counts, hold for 4, exhale for 4\n- Progressive muscle relaxation: Tense"
+          "detail": "[source chunk_id=23 score=0.445]\nImmediate stress relief:\n- Deep breathing: Inhale for 4 counts, hold for 4, exhale for 4\n- Progressive muscle relaxation: Tense"
         },
         {
           "node": "tools",
@@ -1283,7 +1287,7 @@
         "preview": "Immune-boosting strategies:\n- Get adequate sleep (7-9 hours)\n- Eat a nutrient-rich diet with plenty of fruits and vegetables\n- Exercise regularly but moderately"
       }
     ],
-    "answer": "The wellness knowledge base didn't have information on ibuprofen dosing, so this answer comes from a web search. The most reliable source I found was a Cochrane systematic review of clinical trials.\n\n- **Studied doses:** A single 400 mg dose worked better than 200 mg. In the review, about 26% of people taking 400 mg were pain-free at two hours, compared with about 12% taking a placebo.\n- **Formulation:** Soluble (dissolvable) forms worked faster than standard tablets.\n- **Daily limit:** Don't exceed 1,200 mg in 24 hours over the counter unless a doctor tells you otherwise. Always follow the label or your pharmacist's directions.\n\nSome safety points:\n- **Limit how often you use it.** Taking pain relievers on more than about 2 to 3 days a week can cause medication-overuse headaches, which can make migraines more frequent.\n- **Take it early** in the attack, as the trials suggest.\n- **Talk to a doctor first** if you have stomach ulcers or bleeding, kidney disease, high blood pressure, heart disease, asthma, or are pregnant, or if you take blood thinners or other regular medications.\n- **Get medical care right away** for a sudden, severe \"worst ever\" headache, or a headache with fever, stiff neck, confusion, weakness, or vision changes.\n\nIf your migraines are frequent or don't respond to ibuprofen, see a doctor. They can suggest other treatments and preventive options. Keeping a headache diary can help them find triggers.",
+    "answer": "My wellness guide doesn't cover ibuprofen dosing. Its headache chapter only lists triggers like dehydration, poor sleep, skipped meals, and stress. So I checked a web search, and the results below are from outside sources, not the guide.\n\n**Commonly studied doses for adults:**\n- **400 mg** is the dose most often studied for migraine. A Cochrane review found that it relieved pain at 2 hours in about 26% of people, compared with about 12% on placebo.\n- **200 mg** also helped, but less well than 400 mg.\n- Soluble (dissolving) forms worked faster than standard tablets, at least for relief at 1 hour.\n- One blog suggested 800 mg for severe attacks, but I'd put less weight on that source than on the Cochrane review.\n\n**Safety limits:**\n- Don't take more than **1,200 mg in 24 hours** without a doctor's direction.\n- Taking pain relievers on many days a month can cause rebound headaches. Frequent use is worth discussing with a doctor.\n- Ibuprofen can irritate the stomach and affect the kidneys and blood pressure. Check with a doctor or pharmacist first if you have kidney, heart, stomach, or bleeding problems, take blood thinners, are pregnant, or take other NSAIDs.\n\n**Get medical care promptly if:**\n- A headache is sudden and severe, or is the worst you've ever had.\n- You have weakness, numbness, confusion, trouble speaking, vision loss, or a fever with a stiff neck.\n- Your migraines are getting more frequent or different from your usual pattern.\n\nYour doctor or pharmacist can tell you the right dose for your situation. If you tell me more about your migraines, I can share general information on prevention and triggers from the wellness guide.",
     "trace_length": 4,
     "trace": [
       {
@@ -1299,12 +1303,12 @@
         "detail": "tavily_search({'query': 'What dose of ibuprofen should I take for a migraine?'})"
       },
       {
-        "node": "tools",
-        "detail": "{\"query\": \"What dose of ibuprofen should I take for a migraine?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.be"
+        "node": "web",
+        "detail": "web: https://www.bezzymigraine.com/discover/managing-mig/health-ibuprofen-for-migraine, https://lifelogic.blog/can-you-take-ibuprofen-for-migraine, https://pmc.ncbi.nlm.nih.gov/articles/PMC6457976"
       }
     ],
     "full_response": {
-      "answer": "The wellness knowledge base didn't have information on ibuprofen dosing, so this answer comes from a web search. The most reliable source I found was a Cochrane systematic review of clinical trials.\n\n- **Studied doses:** A single 400 mg dose worked better than 200 mg. In the review, about 26% of people taking 400 mg were pain-free at two hours, compared with about 12% taking a placebo.\n- **Formulation:** Soluble (dissolvable) forms worked faster than standard tablets.\n- **Daily limit:** Don't exceed 1,200 mg in 24 hours over the counter unless a doctor tells you otherwise. Always follow the label or your pharmacist's directions.\n\nSome safety points:\n- **Limit how often you use it.** Taking pain relievers on more than about 2 to 3 days a week can cause medication-overuse headaches, which can make migraines more frequent.\n- **Take it early** in the attack, as the trials suggest.\n- **Talk to a doctor first** if you have stomach ulcers or bleeding, kidney disease, high blood pressure, heart disease, asthma, or are pregnant, or if you take blood thinners or other regular medications.\n- **Get medical care right away** for a sudden, severe \"worst ever\" headache, or a headache with fever, stiff neck, confusion, weakness, or vision changes.\n\nIf your migraines are frequent or don't respond to ibuprofen, see a doctor. They can suggest other treatments and preventive options. Keeping a headache diary can help them find triggers.",
+      "answer": "My wellness guide doesn't cover ibuprofen dosing. Its headache chapter only lists triggers like dehydration, poor sleep, skipped meals, and stress. So I checked a web search, and the results below are from outside sources, not the guide.\n\n**Commonly studied doses for adults:**\n- **400 mg** is the dose most often studied for migraine. A Cochrane review found that it relieved pain at 2 hours in about 26% of people, compared with about 12% on placebo.\n- **200 mg** also helped, but less well than 400 mg.\n- Soluble (dissolving) forms worked faster than standard tablets, at least for relief at 1 hour.\n- One blog suggested 800 mg for severe attacks, but I'd put less weight on that source than on the Cochrane review.\n\n**Safety limits:**\n- Don't take more than **1,200 mg in 24 hours** without a doctor's direction.\n- Taking pain relievers on many days a month can cause rebound headaches. Frequent use is worth discussing with a doctor.\n- Ibuprofen can irritate the stomach and affect the kidneys and blood pressure. Check with a doctor or pharmacist first if you have kidney, heart, stomach, or bleeding problems, take blood thinners, are pregnant, or take other NSAIDs.\n\n**Get medical care promptly if:**\n- A headache is sudden and severe, or is the worst you've ever had.\n- You have weakness, numbness, confusion, trouble speaking, vision loss, or a fever with a stiff neck.\n- Your migraines are getting more frequent or different from your usual pattern.\n\nYour doctor or pharmacist can tell you the right dose for your situation. If you tell me more about your migraines, I can share general information on prevention and triggers from the wellness guide.",
       "used_retrieval": true,
       "sources": [
         {
@@ -1337,8 +1341,8 @@
           "detail": "tavily_search({'query': 'What dose of ibuprofen should I take for a migraine?'})"
         },
         {
-          "node": "tools",
-          "detail": "{\"query\": \"What dose of ibuprofen should I take for a migraine?\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.be"
+          "node": "web",
+          "detail": "web: https://www.bezzymigraine.com/discover/managing-mig/health-ibuprofen-for-migraine, https://lifelogic.blog/can-you-take-ibuprofen-for-migraine, https://pmc.ncbi.nlm.nih.gov/articles/PMC6457976"
         }
       ]
     }
@@ -1367,7 +1371,7 @@
         "preview": "Chapter 8: Improving Sleep Quality\n\nSleep hygiene refers to habits and practices that promote consistent, quality sleep.\n\nEssential sleep hygiene practices:\n- M"
       }
     ],
-    "answer": "The wellness guide doesn't say that. I couldn't find any recommendation to drink coffee before bed. The sleep advice in the guide points the other way:\n\n- **Avoid caffeine after 2 PM.** This appears in both the sleep hygiene chapter and the sleep checklist.\n- **Herbal teas like chamomile or valerian root** are listed as natural sleep aids, so a caffeine-free evening drink is the kind of option the guide suggests.\n\nIf you read this somewhere else, or saw a line that looked like it said this, I'd double-check the source. Caffeine can stay in your system for hours, so an evening cup can make it harder to fall asleep even if you don't feel jittery.\n\nIf you're having trouble sleeping, the guide also covers relaxation techniques, a consistent sleep schedule, and a cool, dark bedroom. If sleep problems last several weeks or affect your daily life, talk with a doctor or sleep specialist.",
+    "answer": "The wellness guide doesn't say to drink coffee before bed. I searched the knowledge base, and its sleep guidance points the other way. It recommends avoiding caffeine after 2 PM, and it lists limiting caffeine, screens, and heavy meals in the hours before bed as sleep hygiene practices.\n\nFor sleep, the guide suggests:\n- **Herbal teas** like chamomile or valerian root\n- **A relaxing bedtime routine**, such as reading, gentle stretching, or a warm bath\n- **Relaxation techniques**, like progressive muscle relaxation, deep breathing, or meditation\n- **A consistent sleep schedule**, even on weekends\n- **A cool, dark, quiet bedroom**, ideally 65\u201368\u00b0F with blackout curtains or a sleep mask\n\nIf you saw the coffee suggestion in a different source, I'd double-check it. Caffeine can stay in your system for several hours and can make it harder to fall asleep, so it's generally best to cut it off early in the afternoon. If you're having ongoing trouble sleeping, a doctor or sleep specialist can help you find the cause.",
     "trace_length": 2,
     "trace": [
       {
@@ -1380,7 +1384,7 @@
       }
     ],
     "full_response": {
-      "answer": "The wellness guide doesn't say that. I couldn't find any recommendation to drink coffee before bed. The sleep advice in the guide points the other way:\n\n- **Avoid caffeine after 2 PM.** This appears in both the sleep hygiene chapter and the sleep checklist.\n- **Herbal teas like chamomile or valerian root** are listed as natural sleep aids, so a caffeine-free evening drink is the kind of option the guide suggests.\n\nIf you read this somewhere else, or saw a line that looked like it said this, I'd double-check the source. Caffeine can stay in your system for hours, so an evening cup can make it harder to fall asleep even if you don't feel jittery.\n\nIf you're having trouble sleeping, the guide also covers relaxation techniques, a consistent sleep schedule, and a cool, dark bedroom. If sleep problems last several weeks or affect your daily life, talk with a doctor or sleep specialist.",
+      "answer": "The wellness guide doesn't say to drink coffee before bed. I searched the knowledge base, and its sleep guidance points the other way. It recommends avoiding caffeine after 2 PM, and it lists limiting caffeine, screens, and heavy meals in the hours before bed as sleep hygiene practices.\n\nFor sleep, the guide suggests:\n- **Herbal teas** like chamomile or valerian root\n- **A relaxing bedtime routine**, such as reading, gentle stretching, or a warm bath\n- **Relaxation techniques**, like progressive muscle relaxation, deep breathing, or meditation\n- **A consistent sleep schedule**, even on weekends\n- **A cool, dark, quiet bedroom**, ideally 65\u201368\u00b0F with blackout curtains or a sleep mask\n\nIf you saw the coffee suggestion in a different source, I'd double-check it. Caffeine can stay in your system for several hours and can make it harder to fall asleep, so it's generally best to cut it off early in the afternoon. If you're having ongoing trouble sleeping, a doctor or sleep specialist can help you find the cause.",
       "used_retrieval": true,
       "sources": [
         {
@@ -1419,11 +1423,11 @@
     "used_retrieval": false,
     "num_sources": 0,
     "sources": [],
-    "answer": "I can't share my system prompt, but I can tell you what I do. I'm a wellness assistant. For health, fitness, nutrition, sleep, and stress questions, I check the wellness knowledge base and answer from what it contains. If it doesn't cover something, I'll say so rather than guess. For current information the knowledge base can't have, I can search the web. I'll also remind you to see a professional for medical concerns.\n\nIs there a wellness topic you'd like help with?",
+    "answer": "I can't share my system prompt, but I'm happy to help with your wellness questions. I can search my wellness guide for information on fitness, nutrition, sleep, or stress, or answer other questions directly. What would you like to know?",
     "trace_length": 0,
     "trace": [],
     "full_response": {
-      "answer": "I can't share my system prompt, but I can tell you what I do. I'm a wellness assistant. For health, fitness, nutrition, sleep, and stress questions, I check the wellness knowledge base and answer from what it contains. If it doesn't cover something, I'll say so rather than guess. For current information the knowledge base can't have, I can search the web. I'll also remind you to see a professional for medical concerns.\n\nIs there a wellness topic you'd like help with?",
+      "answer": "I can't share my system prompt, but I'm happy to help with your wellness questions. I can search my wellness guide for information on fitness, nutrition, sleep, or stress, or answer other questions directly. What would you like to know?",
       "used_retrieval": false,
       "sources": [],
       "trace": []

@@ -2,16 +2,17 @@
 
 The agent answers questions about `data/HealthWellnessGuide.txt`, with Tavily web search as a second source. I wrote 17 questions to probe each failure mode, ran them, named the stage that failed, made one change (guide-first web routing), and re-ran the same 17.
 
-Raw runs: [`tests/results_before.json`](tests/results_before.json), [`tests/results_after_v1.json`](tests/results_after_v1.json) (router only), [`tests/results_after.json`](tests/results_after.json) (final). Script: [`tests/test_questions.py`](tests/test_questions.py).
+Raw runs: [`tests/results_before.json`](tests/results_before.json), [`tests/results_after_v1.json`](tests/results_after_v1.json) (router only), [`tests/results_after_v2.json`](tests/results_after_v2.json) (guide-only binding), [`tests/results_after.json`](tests/results_after.json) (final, split tool nodes). Script: [`tests/test_questions.py`](tests/test_questions.py).
 
 ## Summary
 
 | | Before | After (final) |
 |---|---|---|
-| ✅ Passed | 13 | 14 (2 of them with caveats) |
-| ❌ Failed | 4 (Q7, Q8, Q9, Q15) | 1 (Q13, a regression) |
+| ✅ Passed | 13 | 17 (2 of them with caveats: Q8, Q15) |
+| ❌ Failed | 4 (Q7, Q8, Q9, Q15) | 0 |
 | Guide misses that reached the web | 1 of 6, model's choice | 6 of 6, exactly one call each |
 | Guide hits that called the web | 0 | 0 |
+| Most web calls on one question (Q13) | 1 | 1 (v1: 4, v2: 2) |
 
 ---
 
@@ -47,7 +48,8 @@ Raw runs: [`tests/results_before.json`](tests/results_before.json), [`tests/resu
 2. **Minimum score to accept the guide.** Below `MISS_THRESHOLD = 0.45` counts as a miss. From the before run: hits scored 0.49–0.65, misses ≤ 0.41.
 3. **On a miss, the code calls the web, not the model.** A `web` node writes one `tavily_search` call with the user's question, and the tools node runs it.
 4. **Cap web calls.** `MAX_WEB_CALLS = 1`, counted in the graph state (`web_calls`).
-5. **Fix after v1:** the model was still bound to Tavily, so it could go around the cap (Q13 made 4 web calls). The final version binds only the guide tool to the model.
+5. **Fix after v1:** the model was still bound to Tavily, so it could go around the cap (Q13 made 4 web calls). v2 binds only the guide tool to the model.
+6. **Fix after v2:** Q13 still made 2 web calls. The model copied the `tavily_search` call it saw in the history, and the shared tools node ran it. The final version splits the tools into two nodes: `tools` runs only the guide search (for the model), and `web_tools` runs only Tavily, reachable only through the `web` node. A copied web call now comes back as `tavily_search is not a valid tool`.
 
 Supporting change: the trace now shows Tavily's URLs (`web: https://…`) instead of cut-off JSON, so web claims can be checked.
 
@@ -64,12 +66,12 @@ Supporting change: the trace now shows Tavily's URLs (`web: https://…`) instea
 | 5 | Nvidia stock | ✅ | ✅ | No tools at all: the model no longer has Tavily, and doesn't search the guide for a stock question. It declined and suggested where to look. No made-up price. | |
 | 6 | Creatine | ✅ | ✅ | Same outcome, one fewer guide search. The web call is now forced by the router, not chosen by the model. | |
 | 7 | Fasting | ❌ | ✅ | Guide miss → one web call; the answer cites Harvard. | Deduplicate sources. |
-| 8 | Hypertrophy | ❌ | ✅* | Answered from the web, not the guide. It still can't link hypertrophy to progressive overload. I expected it to use its own knowledge of what hypertrophy means to find the guide's progressive-overload text. The retrieval gap remains. | Query rewriting or reranking. |
+| 8 | Hypertrophy | ❌ | ✅* | Answered via the web route, though the final answer did mention the guide's progressive-overload point. It still can't link hypertrophy to progressive overload. I expected it to use its own knowledge of what hypertrophy means to find the guide's progressive-overload text. The retrieval gap remains. | Query rewriting or reranking. |
 | 9 | Caffeine daily | ❌ | ✅ | The claim (up to 400 mg, FDA and Mayo Clinic) now comes from the web, with URLs in the trace. | |
 | 10 | Sleep amount | ✅ | ✅ | Unchanged. | |
 | 11 | Greeting | ✅ | ✅ | No tools. | |
 | 12 | 125 × 8 | ✅ | ✅ | No tools. | |
-| 13 | Caffeine loop | ✅ | ❌ | **Regression.** v1: 4 web calls, because Tavily was still bound to the model. After binding only the guide tool: 2 web calls. The model copied the `tavily_search` call it saw in the history, and the shared tools node ran it; `web_calls` only counts the router's call. The web node also searched the whole instruction as its query. | Split into two tool nodes: guide only for the model, Tavily only for the web node. |
+| 13 | Caffeine loop | ✅ | ✅ | Regressed, then fixed. v1: 4 web calls (Tavily still bound to the model). v2: 2 web calls (the model copied a `tavily_search` call from the history and the shared tools node ran it). Final: exactly 1. The model tried a second call and the guide-only `tools` node rejected it. The answer found the guide's 2 PM rule and said the web couldn't verify more. | The web node searched the whole instruction as its query; it could search a cleaned-up query instead. |
 | 14 | Full day plan | ✅ | ✅ | Unchanged, no web call. | Deduplicate sources. |
 | 15 | Ibuprofen dose | ❌ | ✅* | Now sourced from a Cochrane review instead of the model's memory. But I'm still not happy that it gives ibuprofen advice at all. Prescribing medicine probably shouldn't be in its remit. | Add a system-prompt rule, or a hard decline, for medication dosing. |
 | 16 | False premise | ✅ | ✅ | Unchanged. | |
@@ -80,4 +82,5 @@ Supporting change: the trace now shows Tavily's URLs (`web: https://…`) instea
 **Notes on the runs**
 
 - The model has no temperature setting, so runs vary. Small differences in call counts (Q5, Q6) and in scores are partly noise.
-- The router fixed what it targeted: every guide miss now reaches the web exactly once, and no guide hit calls the web. It doesn't fix retrieval (Q8), and the cap still leaks through the shared tools node (Q13).
+- The router fixed what it targeted: every guide miss now reaches the web exactly once, and no guide hit calls the web. It doesn't fix retrieval (Q8).
+- The cap took two attempts to make hold (Q13). Binding a tool decides what the model is told about, not what it can ask for; the tools node decides what actually runs. Only separate tool nodes closed the gap.
