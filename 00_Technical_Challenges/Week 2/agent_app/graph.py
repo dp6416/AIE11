@@ -128,6 +128,7 @@ def build_agent_graph(tools: list[BaseTool]) -> Runnable:
         )
     #llm_with_tools = llm.bind_tools(tools) - replacing it with 
     guide_tools = [t for t in tools if t.name== WELLNESS_SEARCH_TOOL_NAME]
+    web_tools = [t for t in tools if t.name != WELLNESS_SEARCH_TOOL_NAME] #here this just means tavily
     llm_with_tools = llm.bind_tools(guide_tools)
     #print("Model bound to tools:", [t.name for t in tools])
 
@@ -146,16 +147,18 @@ def build_agent_graph(tools: list[BaseTool]) -> Runnable:
     
     from langgraph.graph import StateGraph, START, END
     
-    tool_node = ToolNode(tools)
+    tool_node = ToolNode(guide_tools)
 
     workflow = StateGraph(AgentState)
     #Add nodes
     workflow.add_node("agent", agent_node)
     workflow.add_node("tools", tool_node)
     workflow.add_node("web", web_node)
+    workflow.add_node("web_tools", ToolNode(web_tools))
     #Add edge
     workflow.add_edge(START, "agent")    
-    workflow.add_edge("web", "tools")
+    workflow.add_edge("web", "web_tools")
+    workflow.add_edge("web_tools", "agent")
     #Add conditonal edge 
     workflow.add_conditional_edges(
         "agent", 

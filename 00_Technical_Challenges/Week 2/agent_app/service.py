@@ -96,7 +96,7 @@ def answer_question(request: AskRequest, agent: Runnable) -> AskResponse:
         elif role == "tool":
             tool_name = getattr(msg, "name", "")
             content = str(msg.content)
-            if tool_name == "tavily_search":
+            if tool_name == "tavily_search" and getattr(msg, "status", "success") != "error":
                 urls = [r["url"] for r in json.loads(content).get("results", [])]
                 traces.append(TraceStep(node="web", detail="web: " + ", ".join(urls)))
             else:
