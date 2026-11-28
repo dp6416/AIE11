@@ -7,12 +7,12 @@ Week 5 this file explains the decisions you made across the whole bootcamp.
 
 **What I changed**
 
-> One sentence. Your Step 4 augmentation (loop cap, scope router, structured output,
-> streaming, memory, reranking, …).
+After every guide search, a router checks the top score. Below 0.45 it forces one Tavily call through a web node, otherwise the agent answers from the guide. In addition, the web tool = Tavily can only be called once. 
 
 **Why**
 
 > Which of your 10 failures it targeted, and the before/after — not a mood, a measurement.
+
 
 **What would change my mind**
 
