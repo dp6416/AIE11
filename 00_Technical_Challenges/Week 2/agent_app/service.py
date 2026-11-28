@@ -15,6 +15,7 @@ from .index import build_retriever
 from .schemas import AskRequest, AskResponse, Source, TraceStep
 from .tools import build_web_search_tool, make_search_tool, WELLNESS_SEARCH_TOOL_NAME
 import re
+import json
 
 
 #below build_agent composes the three stubs into one ready agent. Called ONCE at startup by api.py.
@@ -95,7 +96,11 @@ def answer_question(request: AskRequest, agent: Runnable) -> AskResponse:
         elif role == "tool":
             tool_name = getattr(msg, "name", "")
             content = str(msg.content)
-            traces.append(TraceStep(node="tools", detail=content[:160]))
+            if tool_name == "tavily_search":
+                urls = [r["url"] for r in json.loads(content).get("results", [])]
+                traces.append(TraceStep(node="web", detail="web: " + ", ".join(urls)))
+            else:
+                traces.append(TraceStep(node="tools", detail=content[:160]))
 
             if tool_name == WELLNESS_SEARCH_TOOL_NAME:
                 used_retrieval = True

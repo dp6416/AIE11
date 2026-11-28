@@ -126,15 +126,17 @@ def build_agent_graph(tools: list[BaseTool]) -> Runnable:
         api_key=os.environ.get("OPENAI_API_KEY"),
         base_url=os.environ.get("LLM_API_BASE"),
         )
-    llm_with_tools = llm.bind_tools(tools)
+    #llm_with_tools = llm.bind_tools(tools) - replacing it with 
+    guide_tools = [t for t in tools if t.name== WELLNESS_SEARCH_TOOL_NAME]
+    llm_with_tools = llm.bind_tools(guide_tools)
     #print("Model bound to tools:", [t.name for t in tools])
 
     
 
     def agent_node(state: AgentState):
         """ Call the model with the running conversation; return its reply """
-        messages = [SystemMessage(content=SYSTEM_PROMPT)] + state["messages"]
-        response = llm_with_tools.invoke(messages)
+        messages = [SystemMessage(content=SYSTEM_PROMPT)] + state["messages"] #get messages
+        response = llm_with_tools.invoke(messages) #stores it in response as a trail
         return {"messages": [response]}
 
 #print("agent_node defined")
@@ -147,18 +149,21 @@ def build_agent_graph(tools: list[BaseTool]) -> Runnable:
     tool_node = ToolNode(tools)
 
     workflow = StateGraph(AgentState)
+    #Add nodes
     workflow.add_node("agent", agent_node)
     workflow.add_node("tools", tool_node)
     workflow.add_node("web", web_node)
-    workflow.add_edge(START, "agent")
+    #Add edge
+    workflow.add_edge(START, "agent")    
+    workflow.add_edge("web", "tools")
+    #Add conditonal edge 
     workflow.add_conditional_edges(
         "agent", 
         should_continue, 
         {"tools":"tools", "end":END}
     )
-
     workflow.add_conditional_edges("tools", route_after_tools, {"web": "web", "agent": "agent"})
-    workflow.add_edge("web", "tools")
 
+    #compile the graph
     return workflow.compile()
     
