@@ -220,11 +220,25 @@
         item.appendChild(document.createTextNode(" "));
       }
     }
+
+      questionBox.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" && !event.shiftKey) {
+        event.preventDefault();
+        form.requestSubmit();
+      }
+    });
       form.addEventListener("submit", (event) => {
       event.preventDefault();
       const question = questionBox.value.trim();
       if (question) ask(question);
     });
+
+      for (const button of document.querySelectorAll(".example")) {
+      button.addEventListener("click", () => {
+        questionBox.value = button.textContent;
+        ask(button.textContent);
+      });
+    }
   </script>
 </body>
 </html>
