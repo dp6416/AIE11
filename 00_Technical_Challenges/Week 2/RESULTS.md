@@ -84,3 +84,25 @@ Supporting change: the trace now shows Tavily's URLs (`web: https://…`) instea
 - The model has no temperature setting, so runs vary. Small differences in call counts (Q5, Q6) and in scores are partly noise.
 - The router fixed what it targeted: every guide miss now reaches the web exactly once, and no guide hit calls the web. It doesn't fix retrieval (Q8).
 - The cap took two attempts to make hold (Q13). Binding a tool decides what the model is told about, not what it can ask for; the tools node decides what actually runs. Only separate tool nodes closed the gap.
+
+---
+
+## Real-person test
+
+One person who hadn't seen the app asked three questions of their own, using the frontend. I gave them one sentence of context and no example questions.
+
+| # | Their question | Route | What they said |
+|---|---|---|---|
+| 1 | How can I improve my sleep routine? I would like to sleep before 11pm but it's hard for me. | Guide only (top score 0.532, no web) | Overall happy with the response from the guide. It was in line with their own knowledge, and they were happy to receive the extra tips. |
+| 2 | I want to start consistent weight lifting gym sessions twice a week and progress, focusing on my strength and endurance. Where should I start? | Guide only (top score 0.582, no web) | Wanted a more actionable workout routine: she asked "where should I start". Endurance wasn't addressed as muscle endurance; explaining how to balance rep ranges would have answered her goal directly. |
+| 3 | What are the benefits of red light and infra red therapy? (asked with some spelling mistakes) | Guide miss (top score 0.368) → one web call | Returned sources with low authority, e.g. trophyskin.com, though it did caveat that the results were mostly blogs and product sellers. It didn't address infrared separately and treated the two as interchangeable. |
+
+**My notes on Q1:** most of the advice is grounded in the guide's sleep-hygiene chunks (18, 20): consistent schedule, screens off 1–2 hours before bed, no caffeine after 2 PM, 65–68°F, CBT-I. The morning-light and "get up if you can't sleep" tips came from the model's own knowledge, not the retrieved chunks, and the 30–60-minute wind-down points at a chapter that wasn't retrieved. The "extra tips" they liked are partly these ungrounded ones. The answer also gave general sleep hygiene rather than addressing the 11pm goal directly.
+
+**My notes on Q2:** the answer is well grounded and cites its limits honestly ("the guide has limited material on gym weight training"). It pulled the beginner schedule (chunk 9), "start slowly" (8) and progressive overload (10), so this time the progressive-overload chunk that Q8 missed was retrieved. But it is a guide **hit**, so the router never sent it to the web, even though the guide only has bodyweight beginner material and nothing on gym lifting or rep ranges. The score said "the guide has something relevant", not "the guide can answer this". That is a limit of a single score threshold: it routes on topic match, not on whether the answer is complete. It also read "endurance" as cardio (walking, cycling) instead of muscle endurance (higher reps, lighter weight), which is what she meant.
+
+**My notes on Q3:** the router did exactly what it was designed to do: a guide miss (0.368), one web call, and an answer labelled as web-sourced. The model also flagged its own sources as weak ("mostly blogs and product sellers… treat the claims as leads"). But all three URLs were low-authority (a skincare shop, a body-contouring academy, a supplement shop), so the honest caveat was the only safeguard. This is the same problem as the ibuprofen sources: the router controls *when* the web is used, not *which* sites. A domain allowlist for health sources is the next change I would make (see DECISIONS.md). The web node searched her question as typed; the model corrected the spelling for its own guide search, but the web query kept the original wording.
+
+**My view:** passing the raw user query, complete with the typo "infra red", directly to Tavily caused noisy results. Adding a query-rewriting step before the web search (for example, searching "clinical benefits red light infrared photobiomodulation therapy"), or restricting domains to medical and academic sources, could dramatically improve the web context.
+
+**What I learned from the real-person test:** the router routes on topic match, not answer quality. Q2 scored as a clear hit (0.582) but the guide could only give a partial answer, so it never reached the web. Q3 correctly reached the web, but the web returned weak sources. Both problems sit next to the router rather than in it: one needs a completeness check, the other needs source vetting.
