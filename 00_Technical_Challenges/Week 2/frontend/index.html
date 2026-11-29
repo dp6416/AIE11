@@ -2,63 +2,92 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Agentic Wellness Search — starter</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
-    textarea { width: 100%; box-sizing: border-box; padding: .6rem; font: inherit; }
-    button { margin-top: .5rem; padding: .5rem 1rem; font: inherit; cursor: pointer; }
-    .banner { background: #fff3cd; color: #664d03; border: 1px solid #ffe69c; padding: .6rem .8rem; border-radius: 6px; font-size: .9rem; }
-    .answer { white-space: pre-wrap; margin-top: 1rem; padding: .8rem; border: 1px solid #8884; border-radius: 6px; }
-    .source { font-size: .85rem; color: #6a6a6a; border-left: 3px solid #8884; padding-left: .6rem; margin: .4rem 0; }
-    .tag { font-size: .75rem; padding: .1rem .4rem; border-radius: 4px; background: #8882; }
+  <meta name="viewport" content="width=device-width, initial-scale=1" /> <!-- Makes the page fit a phone screen instead of shrinking a desktop layout. -->
+  <title>Wellness Agent</title>
+  <style>  
+        :root { color-scheme: light dark; }  /* Follows the computer’s light or dark mode, so the page isn’t glaring white in dark mode. */
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 1.5;
+    }
+    h1 { margin-bottom: 0.25rem; }
+    .subtitle { margin-top: 0; color: #888; }
+
+        form { display: flex; gap: 0.5rem; align-items: flex-start; }
+    textarea {
+      flex: 1;
+      padding: 0.6rem;
+      font: inherit;
+      border-radius: 6px;
+      border: 1px solid #8886;
+    }
+    button { font: inherit; cursor: pointer; border-radius: 6px; padding: 0.5rem 1rem; }
+    button:disabled { opacity: 0.5; cursor: wait; }
+    #examples { margin: 0.75rem 0 1.5rem; font-size: 0.9rem; color: #888; }
+    .example { font-size: 0.85rem; padding: 0.25rem 0.6rem; margin: 0.2rem; }
+
+        section {
+      border: 1px solid #8884;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+    h2 { margin-top: 0; font-size: 1.1rem; }
+    #answer { white-space: pre-wrap; }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.1rem 0.5rem;
+      margin: 0.75rem 0.4rem 0 0;
+      border-radius: 999px;
+      background: #8882;
+    }
+    .badge.web { background: #f5c54255; }
+
+        #panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    @media (max-width: 700px) { #panels { grid-template-columns: 1fr; } }
+    .hint { font-size: 0.8rem; font-weight: normal; color: #888; }
+    ol { padding-left: 1.4rem; margin: 0; }
+    li { margin-bottom: 0.6rem; font-size: 0.9rem; overflow-wrap: anywhere; }
+    .meta { font-family: ui-monospace, monospace; font-size: 0.8rem; color: #888; }
+    .node { font-weight: bold; }
+    .node.web { color: #b8860b; }
   </style>
 </head>
 <body>
-  <h1>Agentic Wellness Search</h1>
+    <h1>Wellness Agent</h1>
+  <p class="subtitle">Answers from the wellness guide first, the web only when the guide misses.</p>
+    <form id="ask-form">
+    <textarea id="question" rows="3" placeholder="Ask a wellness question…"></textarea>
+    <button type="submit" id="ask-button">Ask</button>
+  </form>
 
-  <p class="banner">
-    ⚠️ <strong>This is a starter page — part of the challenge is to replace it.</strong>
-    It exists only to prove the backend works. Build your own UI (streaming, chat history,
-    a sources panel, your own styling) against the same <code>POST /ask</code> endpoint.
-    API docs are at <a href="/docs">/docs</a>.
-  </p>
+  <div id="examples">
+    Try:
+    <button type="button" class="example">How many chin tucks are recommended and for how long?</button>
+    <button type="button" class="example">What dose of ibuprofen should I take for a migraine?</button>
+    <button type="button" class="example">What's 125x8</button>
+  </div>
 
-  <textarea id="q" rows="3" placeholder="Ask a wellness question…">What are some tips for better sleep?</textarea>
-  <button id="go">Ask</button>
-
-  <div id="out"></div>
-
+    <section id="answer-card" hidden>
+    <h2>Answer</h2>
+    <div id="answer"></div>
+    <div id="badges"></div>
+  </section>
+    <div id="panels" hidden>
+    <section>
+      <h2>Sources <span class="hint">from the guide</span></h2>
+      <ol id="sources"></ol>
+    </section>
+    <section>
+      <h2>Trace <span class="hint">what the agent did</span></h2>
+      <ol id="trace"></ol>
+    </section>
+  </div>
   <script>
-    const out = document.getElementById("out");
-    document.getElementById("go").addEventListener("click", async () => {
-      const question = document.getElementById("q").value.trim();
-      if (!question) return;
-      out.innerHTML = "<p>Thinking…</p>";
-      try {
-        const res = await fetch("/ask", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question, k: 3 }),
-        });
-        if (!res.ok) {
-          const err = await res.json().catch(() => ({}));
-          out.innerHTML = `<p class="banner">${res.status}: ${err.detail || "request failed"}</p>`;
-          return;
-        }
-        const data = await res.json();
-        const sources = (data.sources || [])
-          .map((s) => `<div class="source">[chunk ${s.chunk_id} · ${s.score.toFixed(3)}] ${s.preview}</div>`)
-          .join("");
-        out.innerHTML =
-          `<div class="answer">${data.answer}</div>` +
-          `<p><span class="tag">retrieval: ${data.used_retrieval ? "used" : "not used"}</span></p>` +
-          sources;
-      } catch (e) {
-        out.innerHTML = `<p class="banner">Network error: ${e}</p>`;
-      }
-    });
   </script>
 </body>
 </html>
