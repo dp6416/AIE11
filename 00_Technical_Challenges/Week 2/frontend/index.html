@@ -49,6 +49,7 @@
 
         #panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
     @media (max-width: 700px) { #panels { grid-template-columns: 1fr; } }
+    [hidden] { display: none !important; }    
     .hint { font-size: 0.8rem; font-weight: normal; color: #888; }
     ol { padding-left: 1.4rem; margin: 0; }
     li { margin-bottom: 0.6rem; font-size: 0.9rem; overflow-wrap: anywhere; }
@@ -88,6 +89,142 @@
     </section>
   </div>
   <script>
+    const form = document.getElementById("ask-form");
+    const questionBox = document.getElementById("question");
+    const askButton = document.getElementById("ask-button");
+
+    const answerCard = document.getElementById("answer-card");
+    const answerBox = document.getElementById("answer");
+    const badges = document.getElementById("badges");
+
+    const panels = document.getElementById("panels");
+    const sourcesList = document.getElementById("sources");
+
+    const traceList = document.getElementById("trace");
+
+    async function ask(question) {
+      answerCard.hidden = false;
+      answerBox.textContent = "Thinking…";
+      badges.textContent = "";
+      sourcesList.textContent = "";
+      traceList.textContent = ""; 
+      panels.hidden = true;
+      askButton.disabled = true;
+      const started = performance.now();
+
+      try {
+        const response = await fetch("/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question: question, k: 3 }),
+        });
+        const data = await response.json();
+        if (!response.ok) {
+          answerBox.textContent = `Error ${response.status}: ${data.detail || "request failed"}`;
+          return;
+        }
+        const seconds = ((performance.now() - started) / 1000).toFixed(1);
+        answerBox.textContent = data.answer;
+        showBadges(data, seconds);
+        showSources(data.sources);
+        showTrace(data.trace);
+        panels.hidden = false;
+        console.log(data);
+      } catch (error) {
+        answerBox.textContent = `Network error: ${error}`;
+      } finally {
+        askButton.disabled = false;
+      }
+    }
+
+    function addBadge(text, extraClass) {
+      const badge = document.createElement("span");
+      badge.className = extraClass ? `badge ${extraClass}` : "badge";
+      badge.textContent = text;
+      badges.appendChild(badge);
+    }
+
+    function showBadges(data, seconds) {
+      const usedWeb = data.trace.some((step) => step.node === "web");
+      addBadge(data.used_retrieval ? "guide used" : "no guide search");
+      if (usedWeb) addBadge("web used", "web");
+      addBadge(`${seconds} s`);
+    }
+
+
+
+        function showSources(sources) {
+      sourcesList.textContent = "";
+      const best = new Map();
+      for (const source of sources) {
+        const seen = best.get(source.chunk_id);
+        if (!seen || source.score > seen.score) best.set(source.chunk_id, source);
+      }
+      const unique = [...best.values()].sort((a, b) => b.score - a.score);
+
+      if (unique.length === 0) {
+        const item = document.createElement("li");
+        item.textContent = "No guide chunks for this question.";
+        sourcesList.appendChild(item);
+        return;
+      }
+      for (const source of unique) {
+        const item = document.createElement("li");
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        meta.textContent = `chunk ${source.chunk_id} · score ${source.score.toFixed(3)}`;
+        const preview = document.createElement("div");
+        preview.textContent = source.preview;
+        item.append(meta, preview);
+        sourcesList.appendChild(item);
+      }
+    }
+
+        function showTrace(trace) {
+      traceList.textContent = "";
+      if (trace.length === 0) {
+        const item = document.createElement("li");
+        item.textContent = "No tools used. The model answered directly.";
+        traceList.appendChild(item);
+        return;
+      }
+      for (const step of trace) {
+        const item = document.createElement("li");
+        const node = document.createElement("span");
+        node.className = step.node === "web" ? "node web" : "node";
+        node.textContent = step.node;
+        item.appendChild(node);
+        item.appendChild(document.createTextNode(" "));
+        if (step.node === "web") {
+          addLinks(item, step.detail);
+        } else {
+          const detail = document.createElement("span");
+          detail.className = "meta";
+          detail.textContent = step.detail;
+          item.appendChild(detail);
+        }
+        traceList.appendChild(item);
+      }
+    }
+
+    function addLinks(item, detail) {
+      const urls = detail.replace(/^web:\s*/, "").split(", ");
+      for (const url of urls) {
+        if (!url.startsWith("https://")) continue;
+        const link = document.createElement("a");
+        link.href = url;
+        link.textContent = new URL(url).hostname;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        item.appendChild(link);
+        item.appendChild(document.createTextNode(" "));
+      }
+    }
+      form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const question = questionBox.value.trim();
+      if (question) ask(question);
+    });
   </script>
 </body>
 </html>
