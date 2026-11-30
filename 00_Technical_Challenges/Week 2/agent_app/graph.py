@@ -76,7 +76,7 @@ def route_after_tools(state: AgentState) -> Literal["web", "agent"]:
         return "web"
     return "agent"
 
-def web_node(state: AgentState):
+def web_node(state: AgentState): #messages has add_messages in Agent_State, so the new AIMessage is appended to the end of the list.
     question = next(m.content for m in state["messages"] if isinstance(m, HumanMessage))
     call = {"name": "tavily_search", "args": {"query": question}, "id": "web_fallback"}
     note = AIMessage(content="", tool_calls=[call])
@@ -157,10 +157,10 @@ def build_agent_graph(tools: list[BaseTool]) -> Runnable:
     workflow.add_node("agent", agent_node)
     workflow.add_node("tools", tool_node)
     workflow.add_node("web", web_node)
-    workflow.add_node("web_tools", ToolNode(web_tools))
+    workflow.add_node("web_tools", ToolNode(web_tools)) #ToolNode runs whatever tool calls are in the last message, and only if it holds that tool:
     #Add edge
     workflow.add_edge(START, "agent")    
-    workflow.add_edge("web", "web_tools")
+    workflow.add_edge("web", "web_tools") #
     workflow.add_edge("web_tools", "agent")
     #Add conditonal edge 
     workflow.add_conditional_edges(
@@ -168,7 +168,7 @@ def build_agent_graph(tools: list[BaseTool]) -> Runnable:
         should_continue, 
         {"tools":"tools", "end":END}
     )
-    workflow.add_conditional_edges("tools", route_after_tools, {"web": "web", "agent": "agent"})
+    workflow.add_conditional_edges("tools", route_after_tools, {"web": "web", "agent": "agent"}) #
 
     #compile the graph
     return workflow.compile()

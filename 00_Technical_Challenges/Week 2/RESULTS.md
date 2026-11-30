@@ -87,6 +87,12 @@ Supporting change: the trace now shows Tavily's URLs (`web: https://…`) instea
 
 ---
 
+## Vibe check
+
+I wanted the guide to be searched first for every health question, and Tavily used only when the guide's answers were weak. The router now does that, but it hangs on one number. 0.45 came from the before run, where chunks that answered the question scored 0.49–0.65 and irrelevant ones scored 0.41 or less. Seventeen questions isn't enough to be confident it's the right line, so it needs more testing. I'm comfortable capping the web at one call per question, because cost is always a consideration. I do wonder whether two calls would sometimes be better, for example when the first web search comes back weak and a refined query would find something better. The answers themselves are the weaker part. The agent sometimes goes off on a tangent or doesn't quite answer what was asked: my tester asked "where should I start?" and got general advice rather than a routine. I'm using Haiku, so I'd like to rerun the same questions with Opus to see whether a stronger model reasons better, even on questions that are generally quite simple. The web sources are also questionable: for red light therapy they came mostly from product sites rather than scientific research. And the model treated red light and infrared as the same thing, which a better source, or better reasoning, should have caught.
+
+---
+
 ## Real-person test
 
 One person who hadn't seen the app asked three questions of their own, using the frontend. I gave them one sentence of context and no example questions.
