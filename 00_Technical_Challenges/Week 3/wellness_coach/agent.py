@@ -30,6 +30,20 @@ from .memory import build_store, make_memory_tools
 from .models import coordinator_model, make_backend, worker_model
 from .subagents import build_specialists
 
+from deepagents.middleware.summarization import SummarizationMiddleware 
+from langchain.agents.middleware import ContextEditingMiddleware, ClearToolUsesEdit, TodoListMiddleware
+
+from deepagents import create_deep_agent
+
+from deepagents.backends import FilesystemBackend
+from deepagents.middleware import SkillsMiddleware
+
+from langchain_tavily import TavilySearch
+import os
+from dotenv import load_dotenv
+load_dotenv()  # Load environment variables from .env file
+
+
 SKILLS_DIR = str((Path(__file__).parent.parent / "skills").absolute())
 
 SYSTEM_PROMPT = """You are the Pocket Wellness Coach - a deep agent running a \
@@ -41,8 +55,15 @@ WORKFLOW for any non-trivial request:
 3. Delegate domain work to your specialists via the task tool instead of doing
    it all yourself.
 4. Follow a skill's SKILL.md when the request matches one.
-5. Offload long outputs - the 30-day plan, each daily check-in, the weekly
-   report - to their own files in the workspace so the chat stays focused.
+5. Offload long outputs to files so the chat stays focused. The file root /
+   is already the workspace - never start a path with "workspace/". Always use
+   exactly these paths:
+     - the 30-day plan:      /plan/30_day_plan.md
+     - each daily check-in:  /checkins/day_NN.md  (two-digit day, e.g. day_03.md)
+     - each weekly report:   /reports/week_N_summary.md
+   Before writing, ls the folder and update an existing file instead of
+   creating a duplicate. To write a weekly report, read that week's check-in
+   files from /checkins/ - do not summarize from the chat.
 6. remember_preference whenever the user shares a durable goal, constraint,
    injury, allergy, or preference.
 7. Finish with a short summary and the list of files you wrote.
@@ -71,7 +92,12 @@ def build_middleware(worker) -> list:
         loop. Copy the stack from Deep Agents Task 6 and pick your own
         ``trigger`` / ``keep`` numbers - then justify them in DECISIONS.md.
     """
-    raise NotImplementedError("agent.py: implement build_middleware (Pillars ①②)")
+    return [TodoListMiddleware(), 
+            SummarizationMiddleware(model=worker, trigger=("tokens", 8000), keep=("messages", 15), backend=make_backend()), 
+            ContextEditingMiddleware(edits=[ClearToolUsesEdit(trigger=6000, keep=3)])
+            ] 
+
+
 
 
 def build_wellness_agent(user_id: str = "sam"):
@@ -102,4 +128,22 @@ def build_wellness_agent(user_id: str = "sam"):
         only through the two memory tools that close over it, so build the store
         once here and pass its tools in ``tools=``.
     """
-    raise NotImplementedError("agent.py: implement build_wellness_agent (capstone)")
+    tavily = TavilySearch(api_key=os.environ.get("TAVILY_API_KEY", None)) #pass tavily as a tool
+
+    skills_backend = FilesystemBackend(root_dir=str(Path(".").absolute()), virtual_mode=True)
+    skills_mw = SkillsMiddleware(backend=skills_backend, sources=["/skills/"])
+
+    tools_da=[make_guide_tool(), tavily, *make_memory_tools(build_store(), user_id)] #deep agent receives guide and tavily
+    tools_sa=[make_guide_tool(),  tavily] 
+
+    model = coordinator_model()
+    backend= make_backend()
+    tools = tools_da 
+    subagent = build_specialists(worker_model(), tools=tools_sa)
+    middleware = [*build_middleware(worker_model()), skills_mw] 
+    system_prompt = SYSTEM_PROMPT
+
+
+    return create_deep_agent(model=model, backend=backend, tools=tools, subagents=subagent, 
+                            middleware=middleware, system_prompt=system_prompt)
+

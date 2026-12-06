@@ -17,14 +17,28 @@ then write your own - pasting them in is not the assignment.
 """
 
 from __future__ import annotations
+#from json import tool #not needed - not sure why it was here
+import os   
+from dotenv import load_dotenv
 
 from langgraph.store.memory import InMemoryStore
+from langchain_openai import OpenAIEmbeddings
 
-EMBED_MODEL = "text-embedding-3-small"
-EMBED_DIMS = 1536
+from uuid import uuid4
+
+from langchain_core.tools import tool #required for the @tool decorator
+  # load .env file for EMBED_MODEL and OPENAI_API_KEY
+load_dotenv()
+EMBED_MODEL = os.environ["EMBED_MODEL"]
+EMBED_DIMS = 1536 #It is a 1536 vector model 
 
 
-def build_store() -> InMemoryStore:
+def build_store(
+    with_embeddings: bool = True,
+    embedding_model: str = EMBED_MODEL,
+    embedding_dims: int = EMBED_DIMS,
+) -> InMemoryStore:   
+
     """Create the long-term memory store, with semantic (embedding) search on.
 
     The coach recalls preferences *by meaning* ("suggest a snack" should surface
@@ -42,7 +56,36 @@ def build_store() -> InMemoryStore:
         the core challenge (one run, many conversations); making it survive a
         restart - SqliteStore / PostgresStore - is the headline Step 4 swap.
     """
-    raise NotImplementedError("memory.py: implement build_store (Pillar ④)")
+
+    """Create a memory store for long-term, semantic, episodic, and procedural memory.
+
+    Args:
+        with_embeddings: Whether to enable semantic search with embeddings.
+        embedding_model: The OpenAI embedding model to use.
+        embedding_dims: The dimension of the embedding vectors.
+
+    Returns:
+        InMemoryStore: A store configured for the specified memory types.
+
+    Note:
+        For production, consider using PostgresStore or other
+        persistent stores.
+    """
+
+    if with_embeddings:
+        embeddings = OpenAIEmbeddings(model=embedding_model, base_url=os.environ.get("LLM_API_BASE", None), api_key=os.environ.get("OPENAI_API_KEY", None))
+        return InMemoryStore(
+            index={
+                "embed": embeddings,
+                "dims": embedding_dims,
+            }
+        )
+    else:
+        return InMemoryStore()
+
+
+
+
 
 
 def make_memory_tools(store: InMemoryStore, user_id: str) -> list:
@@ -72,4 +115,35 @@ def make_memory_tools(store: InMemoryStore, user_id: str) -> list:
         each hit's ``.value["text"]`` is what you stored. This is Deep Agents
         Task 8's ``remember_fact`` / ``recall_facts``, scoped to ``user_id``.
     """
-    raise NotImplementedError("memory.py: implement make_memory_tools (Pillar ④)")
+    preference_ns=(user_id, "preference")
+
+    @tool
+    def remember_preference(preference:str) -> str:
+        """
+        Call this whenever the user shares a durable goal, constraint, injury,
+        allergy, or preference. Saves it under this user's namespace and confirms.
+        """
+     
+        store.put(preference_ns, str(uuid4()), {"text":preference})
+        return f"Preference saved for user {user_id}: {preference}"
+
+    
+    @tool
+    def recall_preferences(query:str) -> str:
+        """
+       Call this to recall what the user has shared that relates to the query. Returns
+       the best-matching preferences (by meaning), or a clear "nothing found" string 
+       so the coach can decide to decline or ask for more info.  
+        """
+        pref_list=[]
+        hits = store.search(preference_ns, query=query, limit=5)
+        if not hits:
+            return f"No preferences found for user {user_id} matching query: {query}"
+        for hit in hits:
+            pref_list.append(hit.value["text"])
+        return "\n".join(pref_list)
+
+    return [remember_preference, recall_preferences]
+
+            
+    

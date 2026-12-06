@@ -36,7 +36,7 @@ def make_guide_tool(data_dir: str | Path = "data"):
         raise FileNotFoundError(f"No .txt corpus found in {data_path.absolute()}")
     paragraphs = _load_paragraphs(txts[0])
 
-    @tool
+    @tool  
     def search_guide(query: str) -> str:
         """Search the local wellness guide for paragraphs relevant to the query."""
         terms = {w.lower().strip(".,?!") for w in query.split() if len(w) > 3}

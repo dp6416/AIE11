@@ -14,7 +14,7 @@ coach called, which files it wrote). It does not implement any pillar itself;
 when a stub is still unwritten, it tells you which file to open.
 """
 
-from __future__ import annotations
+from __future__ import annotations #__future__ means that we can use annotations from future versions of Python, which can help with type hinting and other features.
 
 import argparse
 import os
@@ -98,7 +98,7 @@ def main() -> None:
     parser.add_argument("--user", default="sam", help="whose long-term memory to use (default: sam)")
     args = parser.parse_args()
 
-    load_dotenv()
+    load_dotenv() #we load_dotenv here because we want to load the environment variables from a .env file, which may contain sensitive information like API keys. This allows us to keep such information out of the source code and manage it separately.
     if not os.environ.get("OPENAI_API_KEY"):
         sys.exit("No OPENAI_API_KEY found. Copy .env.example to .env in THIS folder and add your key.")
 
@@ -107,7 +107,7 @@ def main() -> None:
     except NotImplementedError as e:
         sys.exit(f"\nA pillar is still unimplemented:\n  {e}\n\nFill in the stubs, then run again. See the README.")
 
-    if args.message:
+    if args.message: #args.message means that the user wants to run a one-shot message instead of interactive mode
         result = run_turn(agent, [{"role": "user", "content": args.message}])
         print(_reply(result))
         trace = _trace(result)
