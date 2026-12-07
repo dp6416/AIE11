@@ -37,6 +37,7 @@ from deepagents import create_deep_agent
 
 from deepagents.backends import FilesystemBackend
 from deepagents.middleware import SkillsMiddleware
+from deepagents.backends import CompositeBackend
 
 from langchain_tavily import TavilySearch
 import os
@@ -93,9 +94,10 @@ def build_middleware(worker) -> list:
         ``trigger`` / ``keep`` numbers - then justify them in DECISIONS.md.
     """
     return [TodoListMiddleware(), 
-            SummarizationMiddleware(model=worker, trigger=("tokens", 8000), keep=("messages", 15), backend=make_backend()), 
-            ContextEditingMiddleware(edits=[ClearToolUsesEdit(trigger=6000, keep=3)])
-            ] 
+            SummarizationMiddleware(model=worker, trigger=("tokens", 20000), keep=("messages", 15), backend=make_backend()), 
+            ContextEditingMiddleware(edits=[ClearToolUsesEdit(trigger=24000, keep=3, exclude_tools=["task",])])
+            ]
+            
 
 
 
@@ -130,14 +132,14 @@ def build_wellness_agent(user_id: str = "sam"):
     """
     tavily = TavilySearch(api_key=os.environ.get("TAVILY_API_KEY", None)) #pass tavily as a tool
 
-    skills_backend = FilesystemBackend(root_dir=str(Path(".").absolute()), virtual_mode=True)
-    skills_mw = SkillsMiddleware(backend=skills_backend, sources=["/skills/"])
+    skills_backend = FilesystemBackend(root_dir=SKILLS_DIR, virtual_mode=True)
+    backend = CompositeBackend(default=make_backend(), routes={"/skills/": skills_backend})
+    skills_mw = SkillsMiddleware(backend=backend, sources=["/skills/"])
 
     tools_da=[make_guide_tool(), tavily, *make_memory_tools(build_store(), user_id)] #deep agent receives guide and tavily
     tools_sa=[make_guide_tool(),  tavily] 
 
     model = coordinator_model()
-    backend= make_backend()
     tools = tools_da 
     subagent = build_specialists(worker_model(), tools=tools_sa)
     middleware = [*build_middleware(worker_model()), skills_mw] 
