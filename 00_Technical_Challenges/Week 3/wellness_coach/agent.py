@@ -95,7 +95,7 @@ def build_middleware(worker) -> list:
     """
     return [TodoListMiddleware(), 
             SummarizationMiddleware(model=worker, trigger=("tokens", 20000), keep=("messages", 15), backend=make_backend()), 
-            ContextEditingMiddleware(edits=[ClearToolUsesEdit(trigger=24000, keep=3, exclude_tools=["task",])])
+            ContextEditingMiddleware(edits=[ClearToolUsesEdit(trigger=24000, keep=3, exclude_tools=["task",])])  
             ]
             
 
@@ -133,16 +133,16 @@ def build_wellness_agent(user_id: str = "sam"):
     tavily = TavilySearch(api_key=os.environ.get("TAVILY_API_KEY", None)) #pass tavily as a tool
 
     skills_backend = FilesystemBackend(root_dir=SKILLS_DIR, virtual_mode=True)
-    backend = CompositeBackend(default=make_backend(), routes={"/skills/": skills_backend})
+    backend = CompositeBackend(default=make_backend(), routes={"/skills/": skills_backend}) #Filesystem backend for others and a backend for Skills root
     skills_mw = SkillsMiddleware(backend=backend, sources=["/skills/"])
 
     tools_da=[make_guide_tool(), tavily, *make_memory_tools(build_store(), user_id)] #deep agent receives guide and tavily
-    tools_sa=[make_guide_tool(),  tavily] 
+    tools_sa=[make_guide_tool(),  tavily] #subagent receives guide and tavily
 
-    model = coordinator_model()
-    tools = tools_da 
-    subagent = build_specialists(worker_model(), tools=tools_sa)
-    middleware = [*build_middleware(worker_model()), skills_mw] 
+    model = coordinator_model() #higher model orchestrating actions
+    tools = tools_da #tools only for the deep agent
+    subagent = build_specialists(worker_model(), tools=tools_sa) #subagents added with worker model (lower cost model) and tools only for sa and prompt
+    middleware = [*build_middleware(worker_model()), skills_mw] #middleware is built with a worker model (lower cost model). Contains Middleware: ToDo, Summary and ContextEditing
     system_prompt = SYSTEM_PROMPT
 
 
