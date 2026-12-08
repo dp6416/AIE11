@@ -58,6 +58,7 @@ If a long session reaches 20000 and the summarizer's own call fails or produces 
 
 ## Other findings (not fixed)
 
+- **Hard-coded user in the prompts (found by the tester):** `SYSTEM_PROMPT` and the exercise and nutrition specialist prompts all assume Sam's knee and peanut allergy. `--user` separates memory, not prompts, so another user gets Sam's constraints, is addressed as "Sam", and (after `/new`) keeps them even after saying they don't apply. See the real-person test.
 - **Memory is in-process only:** the store is `InMemoryStore`, so it survives `/new` but not a restart. Confirmed by F3: after a restart the coach recalled nothing and asked again. A SqliteStore or PostgresStore in `build_store` is the fix; I did not implement it for lack of time.
 - **Recall is skipped on "trivial" requests (F1):** the prompt says to call `recall_preferences` first, but the coach skips it for a snack request. A prompt line saying to recall before *any* suggestion would likely fix it; not tested.
 - **Delegation is not guaranteed:** in both of today's Turn A runs the coordinator made two `task` calls, not three, and gave sleep no section (the traces don't name the specialist, so I infer sleep was the one skipped). Turn B answered inline when the plan already held the answer.
@@ -73,3 +74,44 @@ If a long session reaches 20000 and the summarizer's own call fails or produces 
 
 The deep agent decides whether to use specialists - and even if you ask it for a wellness plan, it may not use (in this case) the sleep specialist. A route configured, could always ensure all three specialists are consulted. Routing wins when the order must be guaranteed and there is some level of a deterministic outcome required, even though the tools themselves may bring back information that is less relevant. But for this challenge, spawning was the right call because there is no graph to wire, and each specialist received its own context. The coordinator could skip a specialist when the plan already had the answer like in Turn B. 
 
+
+---
+
+## Real-person test (one tester, three turns plus a `/new` check)
+
+**Setup:** `uv run python -m wellness_coach --user <name>`, with `workspace/` cleared first. The `--user` flag separates the memory store, not the prompts.
+
+**Turn 1, in their words:** "I am struggling to sleep by 11pm. Write me a 5 day wellness plan."
+
+**Their reaction:** "Reply seems a bit repetitive for each day." They also called the plan "boring and generic" when I asked.
+
+**What the trace showed:**
+- Followed the request: 5 days, not the default 30, with a wind-down, screen cutoff, caffeine cutoff and a "get up after 20 minutes" rule.
+- Delegated once. The trace doesn't name the specialist, but the content was sleep, so it was most likely the sleep specialist. The first time a sleep-only request clearly used it. I checked in LangSmith and it was the sleep specialist.
+- Saved three preferences, including the knee and peanut allergy the tester never mentioned.
+
+**What went wrong:**
+- **Sam's constraints applied to the tester.** The reply said "knee-friendly" and "every snack is peanut-free", and saved the knee and allergy to the tester's profile. Cause: `SYSTEM_PROMPT` ("The user is Sam…") and the exercise and nutrition specialist prompts all hard-code Sam's constraints. `--user` separates memory, not prompts.
+- **Repetitive:** about 1,150 words, with the same five headings every day. Only small details change, so the reply repeats the routine.
+- **Wrong target time:** the goal says "asleep by 11:00 pm", but lights-out is 11:00 pm on all five days, and Day 2 says "aim to be in bed by 11 pm". Lights-out for "asleep by 11" should be earlier, roughly 10:30 pm.
+- **Unasked:** the coach didn't ask the tester's current bedtime or sleep pattern before writing the plan.
+
+**Turn 2 (a deliberate correction):** "It turns out I do not have knee problems and a peanut allergy. I am free of both medical issues. Rewrite the plan."
+
+**Result:** the rewritten plan had no knee, peanut or allergy content (0 matches in `plan/5_day_sleep_plan.md`), so within that conversation the user's correction overrode the hard-coded prompts for the plan (it did not survive `/new`, see below). Trace: three `remember_preference` calls, then `task`, `ls`, `write_file`, then a second `remember_preference`, `task`, `write_file`. The reply admits the old knee and peanut entries are still in the store and can't be deleted with the tools, so a later `recall` may return both ("The earlier entries are still stored, and I can't delete them with the tools I have, but the correction supersedes them. If you start a daily check-in or weekly report, I'll use the corrected profile"). Still repetitive (same five headings each day) and still "lights out at 11 pm" on all five days.
+
+**Turn 3:** "I tried the plan. I fell asleep by 11.30am but woke up at 4am for half an hour followed by a deep sleep until 7am."
+
+**Result:** the coach wrote `/checkins/day_01.md` with the late sleep onset, the 4am waking and a Day 2 follow-up (cooler room, avoid the clock, breathing), and did not change the plan. It read "11.30am" as 11:30 pm and asked the user to confirm. It still repeated the 11:00 pm lights-out target, so the bedtime contradiction from Turn 1 is unfixed. The reply doesn't say what the three `remember_preference` calls saved.
+
+**What this means:** the coach's behaviour is shaped by defaults written for one user. The tester could correct it, but the specialist prompts still carry Sam's constraints, and the plan's structure comes from a "what to return" instruction that asks for the same headings every day. The fix would be to take user constraints from memory into every `task` brief, ask for the user's bedtime before planning, and compute lights-out from the target sleep time.
+
+**`/new` check (the correction did not survive):**
+
+After `/new`, the tester sent "I want to eat some peanut butter" and then "I want to eat peanut butter and jam sandwich". Both replies refused or warned: the first said "I can't recommend peanut butter, since you have a peanut allergy" (LangSmith shows a single model call with no tool calls), and the second opened "Sam, please don't make this one" and applied Sam's allergy and epinephrine advice. The tester had said twice that they have no allergy. Neither reply called `recall_preferences`.
+
+Within the same conversation, before `/new`, the coach had accepted the correction ("Go ahead... peanut butter is fine") with no new tool calls, so that only shows the correction was still in the chat, not that it was stored usefully.
+
+**Why:** after `/new` the chat is gone, so the only context is `SYSTEM_PROMPT`, which says "The user is Sam, who has... a peanut allergy". The coach has no reason to look anything up when the prompt already answers the question, so it doesn't call `recall_preferences` (it is a tool the model chooses to use). Even if it had recalled, the store holds both the old "peanut allergy" entry and the new "no allergy" entry, and nothing deletes or supersedes the old one, so a search for "peanut butter" could return both and the model would have to pick. I could not see which source the allergy came from in the trace, so this is my explanation, not a proven cause.
+
+**To fix (not done):** inject the user's stored preferences into every turn instead of hard-coding them in the system prompt (the README's "deterministic recall" augmentation), and remove Sam's constraints from `SYSTEM_PROMPT` and the exercise and nutrition specialist prompts. User preferences don't belong in the system prompt: it overrides the real ones, which is dangerous for something as serious as a peanut allergy. I stopped testing food prompts on the tester here, since each wrong answer gives a real person allergy-emergency advice they don't need.
