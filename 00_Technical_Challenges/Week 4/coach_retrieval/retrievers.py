@@ -42,6 +42,8 @@ class RetrievedDocument:
 # --------------------------------------------------------------------------- #
 # ✅ GIVEN - the dense baseline (plain numpy cosine over OpenAI embeddings).    #
 # --------------------------------------------------------------------------- #
+
+
 def build_dense_retriever(corpus: list[Document], embedder) -> Retriever:
     """Embed every chunk once; retrieve by cosine similarity. The baseline.
 
@@ -153,7 +155,7 @@ def build_hybrid_retriever(dense: Retriever, bm25: Retriever, rrf_k: int = 60) -
 
     return build_hybrid_retriever
 
-
+#uses reranker for rerank retriever 
 def build_rerank_retriever(base: Retriever, reranker, candidate_k: int = 20) -> Retriever: #for rerank, this uses the result of the hybrid
     """Retrieve a wide pool, then re-score it with a cross-encoder.  Task 4.
 

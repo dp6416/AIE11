@@ -58,6 +58,8 @@ def load_eval_cases(path: str | Path = "data/eval_cases.jsonl") -> list[EvalCase
 # --------------------------------------------------------------------------- #
 # ✏️ YOURS TO WRITE - the two metrics.                                         #
 # --------------------------------------------------------------------------- #
+
+#used by compare
 def recall_at_k(retriever, cases: list[EvalCase], k: int = 5) -> float:
     """Fraction of cases whose relevant source appeared in the top k.  Task 5.
 
