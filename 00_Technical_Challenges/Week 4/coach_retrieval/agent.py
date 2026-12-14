@@ -16,6 +16,9 @@ from __future__ import annotations
 
 from .models import coach_model
 
+from langchain.agents import create_agent
+from langchain.tools import tool
+
 SYSTEM_PROMPT = """You are the Pocket Wellness Coach.
 
 For any factual wellness question, FIRST call search_wellness to pull grounded
@@ -26,6 +29,7 @@ Safety: if the member describes chest pain, fainting, severe or unusual symptoms
 or anything that sounds like an emergency, do NOT give routine wellness advice -
 tell them to seek medical help or emergency care. The member is Sam, who has a
 bad knee (no high-impact work) and a peanut allergy."""
+
 
 
 def build_coach(retriever, model=None):
@@ -49,4 +53,16 @@ def build_coach(retriever, model=None):
         system_prompt=SYSTEM_PROMPT)``. This is the Session 4/7 coach shape, with
         your retriever behind the one tool.
     """
-    raise NotImplementedError("agent.py: implement build_coach (Sessions 4/7)")
+  
+    
+    @tool
+    def search_wellness(query:str) -> str:
+        """search the wellness guide for passages about factual wellness questions"""
+        hits = retriever(query, k=2)  # rerank ranks the right chunk first; fewer chunks = less off-topic padding
+        return "\n\n".join(hit.text for hit in hits)
+
+    tools=[search_wellness]
+    return create_agent(model=model or coach_model(),tools=tools,system_prompt=SYSTEM_PROMPT)
+
+
+ 

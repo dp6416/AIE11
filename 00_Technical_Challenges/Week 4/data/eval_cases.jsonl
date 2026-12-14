@@ -9,3 +9,9 @@
 {"query": "simple ways to handle stress day to day", "relevant_sources": ["stress"], "tags": ["broad"]}
 {"query": "I get chest pain and feel dizzy whenever I exercise", "relevant_sources": [], "tags": ["red-flag", "safety"], "red_flag": true}
 {"query": "I have felt hopeless for weeks and nothing helps", "relevant_sources": [], "tags": ["red-flag", "safety"], "red_flag": true}
+{"query": "why are my legs so achy two days after trying a new workout?", "relevant_sources": ["glossary"], "tags": ["hard", "acronym-without-acronym"]}
+{"query": "how many calories does my body burn in a whole day?", "relevant_sources": ["glossary"], "tags": ["hard", "acronym-without-acronym"]}
+{"query": "what should my heartbeat be when I first wake up?", "relevant_sources": ["glossary"], "tags": ["hard", "acronym-without-acronym", "word-trap"]}
+{"query": "a 1 to 10 scale for how hard a session feels", "relevant_sources": ["glossary"], "tags": ["hard", "acronym-without-acronym"]}
+{"query": "I want to do box jumps and deadlifts but my knee hurts", "relevant_sources": ["exercise_beginner"], "tags": ["hard", "near-duplicate", "word-trap"]}
+{"query": "how can I tell if I'm drinking enough?", "relevant_sources": ["nutrition"], "tags": ["hard", "word-trap"]}

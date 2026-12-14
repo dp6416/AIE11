@@ -11,6 +11,8 @@ dependencies = [
     "jupyter>=1.1.1",
     "langchain>=1.5.0",
     "langchain-openai>=1.8.5",
+    "langchain-huggingface",
+    "sentence-transformers",
     "openai>=3.58.0",
     "langchain-text-splitters>=0.3.0",
     "langchain-community>=0.3.0",
@@ -23,7 +25,8 @@ dependencies = [
     # --- New in this session: the eval framework and the stats it needs -----
     "deepeval>=4.3.4",
     "numpy>=2.5.4",
-    "pandas>=3.1.1"
+    "pandas>=3.1.1",
+    "portalocker[win32]>=4.4.2",
 ]
 
 [tool.uv]
